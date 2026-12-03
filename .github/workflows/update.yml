@@ -12,14 +12,11 @@ jobs:
   update:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
+      - uses: actions/checkout@v5
       - name: 抓取播放清單
         env:
           YT_API_KEY: ${{ secrets.YT_API_KEY }}
-        run: python scripts/update.py
+        run: python3 scripts/update.py
       - name: 存檔
         run: |
           git config user.name "github-actions[bot]"
