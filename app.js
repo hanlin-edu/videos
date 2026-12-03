@@ -51,7 +51,7 @@
       for (const v of vids) {
         const c = document.createElement("button");
         c.className = "card";
-        c.innerHTML = `<img loading="lazy" alt="" src="https://i.ytimg.com/vi/${v.id}/mqdefault.jpg"><span></span>`;
+        c.innerHTML = `<div class="thumb"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/${v.id}/mqdefault.jpg"></div><span></span>`;
         c.querySelector("span").textContent = v.title;
         c.onclick = () => play(v);
         grid.append(c);

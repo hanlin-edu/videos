@@ -4,14 +4,31 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>研習影片</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Iansui&family=Chiron+GoRound+TC:wght@400;600;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="top">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="crayon"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3"/></filter>
+</svg>
+
+<header class="hero">
+  <div class="sun s1"></div><div class="sun s2"></div>
+  <p class="pill">線上研習</p>
   <h1>研習影片</h1>
-  <input id="q" type="search" placeholder="搜尋影片標題" aria-label="搜尋影片標題">
+  <p class="sub">六大領域・隨時回看</p>
+  <svg class="hills" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true">
+    <path filter="url(#crayon)" fill="#b9dc7a" d="M-30 70 C150 20 300 30 420 60 C560 95 700 25 860 40 C1000 55 1100 30 1230 45 V150 H-30Z"/>
+    <path filter="url(#crayon)" fill="#7fc25a" d="M-30 95 C180 60 330 80 500 90 C680 100 820 65 1000 75 C1100 80 1160 85 1230 80 V150 H-30Z"/>
+  </svg>
 </header>
-<nav id="subjects" class="subjects" aria-label="科目"></nav>
+
+<div class="bar">
+  <nav id="subjects" class="subjects" aria-label="科目"></nav>
+  <input id="q" type="search" placeholder="🔍 搜尋影片標題" aria-label="搜尋影片標題">
+</div>
 <nav id="terms" class="terms" aria-label="學期"></nav>
 <main id="list"></main>
 <footer id="foot"></footer>
