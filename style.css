@@ -17,7 +17,7 @@ section h2 small{font-weight:400;color:var(--muted);font-size:14px;margin-left:8
 .card{all:unset;cursor:pointer;background:var(--card);border-radius:12px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;transition:transform .15s}
 .card:hover,.card:focus-visible{transform:translateY(-2px);outline:2px solid var(--accent)}
 .card img{width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--chip);display:block}
-.card span{padding:10px 12px 14px;font-size:15px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card span{margin:10px 12px 14px;font-size:15px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .empty{color:var(--muted);padding:40px 0;text-align:center}
 footer{text-align:center;color:var(--muted);font-size:13px;padding:0 16px 24px}
 dialog{border:0;padding:0;background:transparent;width:min(1000px,96vw);max-width:none}
@@ -28,4 +28,4 @@ dialog::backdrop{background:rgba(0,0,0,.75)}
 #close{border:0;background:var(--chip);color:var(--ink);width:36px;height:36px;border-radius:50%;font-size:16px;cursor:pointer}
 .frame{aspect-ratio:16/9;background:#000}
 .frame iframe{width:100%;height:100%;border:0;display:block}
-@media (max-width:520px){.grid{grid-template-columns:repeat(2,1fr);gap:10px}.card span{font-size:14px;padding:8px 10px 10px}.subjects button{padding:7px 14px;font-size:16px}h1{font-size:22px}}
+@media (max-width:520px){.grid{grid-template-columns:repeat(2,1fr);gap:10px}.card span{font-size:14px;margin:8px 10px 10px}.subjects button{padding:7px 14px;font-size:16px}h1{font-size:22px}}
