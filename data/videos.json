@@ -1,1 +1,2884 @@
-{"updated":"尚未更新","subjects":["國語","數學","自然","社會","綜合","健體"],"videos":[]}
+{
+ "updated": "2026-12-03 18:33",
+ "subjects": [
+  "國語",
+  "數學",
+  "自然",
+  "社會",
+  "綜合",
+  "健體"
+ ],
+ "videos": [
+  {
+   "subject": "國語",
+   "id": "8zS_KY_bpj4",
+   "title": "115上國語研習—國語融入生成式AI素養初體驗：以高年級詩詞教學為例(馬孟平老師)",
+   "published": "2026-12-01T05:28:47Z",
+   "year": 115,
+   "order": 1,
+   "term": "115上學期"
+  },
+  {
+   "subject": "綜合",
+   "id": "lsGwLP_8OFk",
+   "title": "【翰林綜合活動研習】看見差異，溫柔接納：運用 SEL 促進全班的「自我覺察與他人理解」",
+   "published": "2026-11-25T07:44:52Z",
+   "year": 115,
+   "order": 1,
+   "term": "115上學期"
+  },
+  {
+   "subject": "國語",
+   "id": "A0NCwMKSYyo",
+   "title": "115上國語研習—從有感寫到自主寫：「寫作材料包」的引導(林用正老師)",
+   "published": "2026-11-10T14:56:11Z",
+   "year": 115,
+   "order": 1,
+   "term": "115上學期"
+  },
+  {
+   "subject": "社會",
+   "id": "w_csgNM0LfM",
+   "title": "【115翰林社會】統整素養X文本重構：發掘教學新創意 - 王哲偉 老師",
+   "published": "2026-11-10T05:20:53Z",
+   "year": 115,
+   "order": 1,
+   "term": "115上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "0VABNXKzEnM",
+   "title": "【08/25 許大偉老師研習回顧精華】Ep.8 - 流程總複習、QA",
+   "published": "2026-09-09T07:33:31Z",
+   "year": 115,
+   "order": 1,
+   "term": "115上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "KovBx8e1hSU",
+   "title": "【08/25 許大偉老師研習回顧精華】Ep.7 - 發布程式，兩種方式",
+   "published": "2026-09-09T07:33:07Z",
+   "year": 115,
+   "order": 1,
+   "term": "115上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "CY4l4NTyh-4",
+   "title": "【08/25 許大偉老師研習回顧精華】Ep.6 - 課後遊戲網頁製作",
+   "published": "2026-09-09T07:32:43Z",
+   "year": 115,
+   "order": 1,
+   "term": "115上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "ziFsSAwCXos",
+   "title": "【08/25 許大偉老師研習回顧精華】Ep.5 - 課前互動網頁製作(二)",
+   "published": "2026-09-09T07:32:16Z",
+   "year": 115,
+   "order": 1,
+   "term": "115上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "KQNvC_JFdDQ",
+   "title": "【08/25 許大偉老師研習回顧精華】Ep.4 - 課前互動網頁製作一",
+   "published": "2026-09-09T07:29:01Z",
+   "year": 115,
+   "order": 1,
+   "term": "115上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "sm_Vxz1xpkg",
+   "title": "【08/25 許大偉老師研習回顧精華】Ep.3 - 如何使用 NotebookLM 生成提示詞",
+   "published": "2026-09-09T07:28:40Z",
+   "year": 115,
+   "order": 1,
+   "term": "115上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "H6x9r0OXAmE",
+   "title": "【08/25 許大偉老師研習回顧精華】Ep.2 - 互動小遊戲成品範例",
+   "published": "2026-09-09T07:27:59Z",
+   "year": 115,
+   "order": 1,
+   "term": "115上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "Q4NmwqP0OqA",
+   "title": "【08/25 許大偉老師研習回顧精華】Ep.1 - 製作互動網頁，要準備什麼？",
+   "published": "2026-09-09T07:26:41Z",
+   "year": 115,
+   "order": 1,
+   "term": "115上學期"
+  },
+  {
+   "subject": "社會",
+   "id": "nkCG-cmHA2c",
+   "title": "【115翰林社會】用padlet 輕鬆打造生活和教室大小事！-陳怡蓉 老師",
+   "published": "2026-08-26T05:28:00Z",
+   "year": 115,
+   "order": 0,
+   "term": "115暑假"
+  },
+  {
+   "subject": "自然",
+   "id": "LB3y61LHTZs",
+   "title": "115翰林國小自然研習：不插電的科學派對：陪伴孩子在科學遊戲中愛上自然課 (講師：盧俊良老師)",
+   "published": "2026-08-25T05:30:39Z",
+   "year": 115,
+   "order": 0,
+   "term": "115暑假"
+  },
+  {
+   "subject": "社會",
+   "id": "PxootYYnH5o",
+   "title": "【115翰林社會】穿越歷史不胡說：用 AI 打造社會課的說書、對話與繪本任務-高珠容 主任",
+   "published": "2026-08-19T06:40:28Z",
+   "year": 115,
+   "order": 0,
+   "term": "115暑假"
+  },
+  {
+   "subject": "國語",
+   "id": "hM_RNBGbbfA",
+   "title": "115上國語暑期研習—SEL融入語文與國際：在課堂裡看見情緒學習(林彥佑老師)",
+   "published": "2026-08-19T03:27:43Z",
+   "year": 115,
+   "order": 0,
+   "term": "115暑假"
+  },
+  {
+   "subject": "自然",
+   "id": "P7G1j78MKPQ",
+   "title": "115翰林國小自然研習：把自然課變好玩！課本實驗的探究轉型術 × 宇宙旅人空間迷思大破解 (講師：魏秀玲老師)",
+   "published": "2026-08-18T06:45:22Z",
+   "year": 115,
+   "order": 0,
+   "term": "115暑假"
+  },
+  {
+   "subject": "數學",
+   "id": "WBYmv9fQMmI",
+   "title": "【4/11毛炳楠老師研習回顧精華】Ep.4 -與課綱相關的學習內容-位值與數序、估算、加與減",
+   "published": "2026-04-22T02:20:22Z",
+   "year": 114,
+   "order": 3,
+   "term": "114下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "XrcsNUVlWHA",
+   "title": "【4/11毛炳楠老師研習回顧精華】Ep.2 - 低中高年級培養數感教學重點",
+   "published": "2026-04-21T11:21:04Z",
+   "year": 114,
+   "order": 3,
+   "term": "114下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "y_tRZsF-724",
+   "title": "【4/11毛炳楠老師研習回顧精華】Ep.10 -數感教學重點-除法",
+   "published": "2026-04-21T11:20:25Z",
+   "year": 114,
+   "order": 3,
+   "term": "114下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "1-VKeEfPSuU",
+   "title": "【4/11毛炳楠老師研習回顧精華】Ep.9 -數感教學重點 -乘法",
+   "published": "2026-04-21T11:19:50Z",
+   "year": 114,
+   "order": 3,
+   "term": "114下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "OxbFsWXoMF4",
+   "title": "【4/11毛炳楠老師研習回顧精華】Ep.6 -數感教學重點-基本加減法",
+   "published": "2026-04-21T11:19:08Z",
+   "year": 114,
+   "order": 3,
+   "term": "114下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "8xgbuh7d7U8",
+   "title": "【4/11毛炳楠老師研習回顧精華】Ep.8 -數感教學重點-合成分解模型",
+   "published": "2026-04-21T11:18:40Z",
+   "year": 114,
+   "order": 3,
+   "term": "114下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "ocYaZ1eQmZ0",
+   "title": "【4/11毛炳楠老師研習回顧精華】Ep.7 -數感教學重點-位值與數數",
+   "published": "2026-04-21T11:18:09Z",
+   "year": 114,
+   "order": 3,
+   "term": "114下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "QCMIcxEWCIo",
+   "title": "【4/11毛炳楠老師研習回顧精華】Ep.11 -從計算機器到思考的主人",
+   "published": "2026-04-21T11:17:42Z",
+   "year": 114,
+   "order": 3,
+   "term": "114下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "cKZ8TQSrJPE",
+   "title": "【4/11毛炳楠老師研習回顧精華】Ep.1 - 什麼是數感",
+   "published": "2026-04-21T11:17:14Z",
+   "year": 114,
+   "order": 3,
+   "term": "114下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "2g4OHIqHQYY",
+   "title": "【4/11毛炳楠老師研習回顧精華】Ep.5 -與課綱相關的學習內容-乘與除",
+   "published": "2026-04-21T11:16:49Z",
+   "year": 114,
+   "order": 3,
+   "term": "114下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "qUEL-1JscUs",
+   "title": "【4/11毛炳楠老師研習回顧精華】Ep.3 -108課綱下細緻的數學視角",
+   "published": "2026-04-21T11:14:23Z",
+   "year": 114,
+   "order": 3,
+   "term": "114下學期"
+  },
+  {
+   "subject": "社會",
+   "id": "UvPUIxXEgPw",
+   "title": "【114翰林社會】跨年段命題力：國中小社會文本拆解與設計-王哲偉老師",
+   "published": "2026-04-16T04:06:09Z",
+   "year": 114,
+   "order": 3,
+   "term": "114下學期"
+  },
+  {
+   "subject": "國語",
+   "id": "HR1Svi47QL4",
+   "title": "114下國語研習—從不敢寫到有感寫：「寫作材料包」的力量(林用正老師)",
+   "published": "2026-04-14T09:16:06Z",
+   "year": 114,
+   "order": 3,
+   "term": "114下學期"
+  },
+  {
+   "subject": "社會",
+   "id": "JCnG9LO90s8",
+   "title": "【114翰林社會】翰林版「瞎掰王」桌遊 : 解鎖 SDGs 與國際議題-阿普蛙工作室 林侃眉老師",
+   "published": "2026-04-01T04:02:25Z",
+   "year": 114,
+   "order": 3,
+   "term": "114下學期"
+  },
+  {
+   "subject": "國語",
+   "id": "BaxjHbVa6Ko",
+   "title": "114下【高年級】課文預習 × 美句寫作的課堂引導分享(講師：張鈞翔老師)",
+   "published": "2026-03-30T10:48:05Z",
+   "year": 114,
+   "order": 3,
+   "term": "114下學期"
+  },
+  {
+   "subject": "社會",
+   "id": "NMiMP3PAmdg",
+   "title": "【114翰林社會】社會課的 SEL 實踐：用 AI 來協作，讓社會課更有感-陳怡蓉老師",
+   "published": "2026-03-30T08:55:27Z",
+   "year": 114,
+   "order": 3,
+   "term": "114下學期"
+  },
+  {
+   "subject": "自然",
+   "id": "6XjYQTEGuE8",
+   "title": "114翰林國小自然研習：臺灣自然生態系―動物追追追(講師：魏秀玲老師)",
+   "published": "2026-03-25T07:29:25Z",
+   "year": 114,
+   "order": 3,
+   "term": "114下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "P_802OpqeYQ",
+   "title": "【3/14吳佳慧老師研習回顧精華】Ep.5 - 四年級等值分數打穩五年級擴約分基礎",
+   "published": "2026-03-19T05:24:40Z",
+   "year": 114,
+   "order": 3,
+   "term": "114下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "tvlZ_irVTDE",
+   "title": "【3/14吳佳慧老師研習回顧精華】Ep.6 - 五年級擴約分教學重點",
+   "published": "2026-03-19T05:19:37Z",
+   "year": 114,
+   "order": 3,
+   "term": "114下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "l2qDlBzbKVE",
+   "title": "【3/14吳佳慧老師研習回顧精華】Ep.7 - 六年級比和比值教學與國中銜接重點",
+   "published": "2026-03-19T05:11:54Z",
+   "year": 114,
+   "order": 3,
+   "term": "114下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "UZvOHGGER8U",
+   "title": "【3/14吳佳慧老師研習回顧精華】Ep.3 - 二升三年級除法教學銜接",
+   "published": "2026-03-19T05:09:48Z",
+   "year": 114,
+   "order": 3,
+   "term": "114下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "dRyR4g-Vdwo",
+   "title": "【3/14吳佳慧老師研習回顧精華】Ep.4 - 二、三年級分數概念教學銜接",
+   "published": "2026-03-19T05:09:46Z",
+   "year": 114,
+   "order": 3,
+   "term": "114下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "x1E-vKz-Clc",
+   "title": "【3/14吳佳慧老師研習回顧精華】Ep.2 - 二年級分裝與平分打穩三年級除法基礎",
+   "published": "2026-03-19T04:58:08Z",
+   "year": 114,
+   "order": 3,
+   "term": "114下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "yyYOHuZnH20",
+   "title": "【3/14吳佳慧老師研習回顧精華】Ep.1 - 各年段銜接關鍵數學概念",
+   "published": "2026-03-19T04:54:53Z",
+   "year": 114,
+   "order": 3,
+   "term": "114下學期"
+  },
+  {
+   "subject": "綜合",
+   "id": "MYiD1vBLCi0",
+   "title": "【翰林綜合活動研習】學生學期資料蒐集（小彧兒老師）",
+   "published": "2026-02-23T22:37:22Z",
+   "year": 114,
+   "order": 3,
+   "term": "114下學期"
+  },
+  {
+   "subject": "社會",
+   "id": "DzBhj2HdXF8",
+   "title": "【114寒假翰林社會】【六年級】六下共備 X Gemini的AI小老師-張崴耑老師",
+   "published": "2026-02-12T14:10:52Z",
+   "year": 114,
+   "order": 2,
+   "term": "114寒假"
+  },
+  {
+   "subject": "自然",
+   "id": "GSghpUEvq3I",
+   "title": "114翰林國小自然研習：從零開始的菜園栽培術(講師：陳民峰老師)",
+   "published": "2026-02-06T13:05:49Z",
+   "year": 114,
+   "order": 2,
+   "term": "114寒假"
+  },
+  {
+   "subject": "數學",
+   "id": "42oOY3Ey2BQ",
+   "title": "【2/2 謝堅教授研習回顧精華】Ep.4- 基準量與比較量怎麼讓學生學得好",
+   "published": "2026-02-04T06:51:09Z",
+   "year": 114,
+   "order": 2,
+   "term": "114寒假"
+  },
+  {
+   "subject": "數學",
+   "id": "Z32-5pTeP2A",
+   "title": "【2/2 謝堅教授研習回顧精華】Ep.5- 六下-速率很抽象，只能背公式嗎",
+   "published": "2026-02-04T06:50:20Z",
+   "year": 114,
+   "order": 2,
+   "term": "114寒假"
+  },
+  {
+   "subject": "數學",
+   "id": "pz3Tm6pHqUs",
+   "title": "【2/2 謝堅教授研習回顧精華】Ep.3- 二下-分裝與平分教學重點",
+   "published": "2026-02-04T06:49:29Z",
+   "year": 114,
+   "order": 2,
+   "term": "114寒假"
+  },
+  {
+   "subject": "數學",
+   "id": "e6q29cIkQdo",
+   "title": "【2/2 謝堅教授研習回顧精華】Ep.6- 六下-角柱與圓柱的體積和表面積教學重點",
+   "published": "2026-02-04T06:47:38Z",
+   "year": 114,
+   "order": 2,
+   "term": "114寒假"
+  },
+  {
+   "subject": "數學",
+   "id": "K8XwmF3JQi4",
+   "title": "【2/2 謝堅教授研習回顧精華】Ep.2- 一下-兩位數的加減不能教直式嗎",
+   "published": "2026-02-04T06:43:02Z",
+   "year": 114,
+   "order": 2,
+   "term": "114寒假"
+  },
+  {
+   "subject": "數學",
+   "id": "LPC09NCOJ4w",
+   "title": "【2/2 謝堅教授研習回顧精華】Ep.1- 一下-20以內的加、減法教學重點",
+   "published": "2026-02-04T06:39:04Z",
+   "year": 114,
+   "order": 2,
+   "term": "114寒假"
+  },
+  {
+   "subject": "社會",
+   "id": "CWkdX3wGeBQ",
+   "title": "【114寒假翰林社會】【五年級】AI世代社會領域教師力：從備課、教學到出題的AI實踐-高珠容 老師",
+   "published": "2026-02-03T14:49:25Z",
+   "year": 114,
+   "order": 2,
+   "term": "114寒假"
+  },
+  {
+   "subject": "國語",
+   "id": "u_TfSgVxEco",
+   "title": "114寒假 國語研習【國語課堂融入SEL，班級經營沒問題】(講師：翁暄睿 老師)",
+   "published": "2026-02-03T02:34:49Z",
+   "year": 114,
+   "order": 2,
+   "term": "114寒假"
+  },
+  {
+   "subject": "綜合",
+   "id": "t4a6kPEULV4",
+   "title": "【翰林綜合活動研習】特殊學生及行為問題有效處理VS輔導紀錄（小魚老師）",
+   "published": "2026-01-04T22:11:48Z",
+   "year": 114,
+   "order": 1,
+   "term": "114上學期"
+  },
+  {
+   "subject": "國語",
+   "id": "KpPcFmXvycU",
+   "title": "114上國語研習 【高年級】告別焦慮，簡易數位工具助你輕鬆教國語 講師：馬孟平 老師",
+   "published": "2025-11-24T02:36:47Z",
+   "year": 114,
+   "order": 1,
+   "term": "114上學期"
+  },
+  {
+   "subject": "國語",
+   "id": "y1aOp7P6V3E",
+   "title": "114上國語研習【硬筆字教學】硬筆字融入課堂，讓學生愛上寫字講師林彥佑 老師",
+   "published": "2025-11-17T08:15:39Z",
+   "year": 114,
+   "order": 1,
+   "term": "114上學期"
+  },
+  {
+   "subject": "國語",
+   "id": "2Pwnd7UqPeQ",
+   "title": "114上國語研習【中年級】趣味劇本教學，教出語文學習力  李純雅 老師",
+   "published": "2025-11-10T05:38:59Z",
+   "year": 114,
+   "order": 1,
+   "term": "114上學期"
+  },
+  {
+   "subject": "國語",
+   "id": "BD2ODp6Q1J0",
+   "title": "114上國語研習【中年級】從課文寫作文，寫作教學有輔助 講師徐培芳 老師",
+   "published": "2025-11-05T01:44:38Z",
+   "year": 114,
+   "order": 1,
+   "term": "114上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "gxYszozrxjU",
+   "title": "【10/16 游自達教授&黃琡懿老師研習回顧精華】Ep.3- 乘除互逆關係的理解與解題",
+   "published": "2025-10-23T08:18:04Z",
+   "year": 114,
+   "order": 1,
+   "term": "114上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "9GVW23cFGc4",
+   "title": "【10/16 游自達教授&黃琡懿老師研習回顧精華】Ep.5- 乘除互逆的核心-高低階轉換的概念",
+   "published": "2025-10-23T08:10:05Z",
+   "year": 114,
+   "order": 1,
+   "term": "114上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "hvrgUOlSHjo",
+   "title": "【10/16 游自達教授&黃琡懿老師研習回顧精華】Ep.6- 乘除互逆關係的認識-在同一情境下認識乘與除",
+   "published": "2025-10-23T08:02:19Z",
+   "year": 114,
+   "order": 1,
+   "term": "114上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "kvlo78A2law",
+   "title": "【10/16 游自達教授&黃琡懿老師研習回顧精華】Ep.7- 乘除互逆關係的認識-將乘除關係視為一體兩面",
+   "published": "2025-10-23T08:01:49Z",
+   "year": 114,
+   "order": 1,
+   "term": "114上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "nDFgzRs4Ags",
+   "title": "【10/16 游自達教授&黃琡懿老師研習回顧精華】Ep.4- 協助學生理解乘除互逆關係的活動",
+   "published": "2025-10-23T07:57:01Z",
+   "year": 114,
+   "order": 1,
+   "term": "114上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "0KwtG3j2UKA",
+   "title": "【10/16 游自達教授&黃琡懿老師研習回顧精華】Ep.2- 乘除互逆關係與乘除關係的發展",
+   "published": "2025-10-23T07:54:36Z",
+   "year": 114,
+   "order": 1,
+   "term": "114上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "HWVzc_U0t8c",
+   "title": "【10/16 游自達教授&黃琡懿老師研習回顧精華】Ep.1- 思考與對話",
+   "published": "2025-10-23T07:51:30Z",
+   "year": 114,
+   "order": 1,
+   "term": "114上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "femkt7TXnzI",
+   "title": "【10/02 游自達教授&黃琡懿老師研習回顧精華】Ep.6- 二年級認識加減互逆與解題應用",
+   "published": "2025-10-23T05:58:42Z",
+   "year": 114,
+   "order": 1,
+   "term": "114上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "eFME2OiNnGo",
+   "title": "【10/02 游自達教授&黃琡懿老師研習回顧精華】Ep.5- 一年級如何穩固部分與整題的概念",
+   "published": "2025-10-23T05:52:38Z",
+   "year": 114,
+   "order": 1,
+   "term": "114上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "pBT2B92CquI",
+   "title": "【10/02 游自達教授&黃琡懿老師研習回顧精華】Ep.4- 協助學生理解加減互逆關係的活動",
+   "published": "2025-10-23T05:45:28Z",
+   "year": 114,
+   "order": 1,
+   "term": "114上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "G5EHb42teWk",
+   "title": "【10/02 游自達教授&黃琡懿老師研習回顧精華】Ep.3- 加減互逆關係的學習脈絡",
+   "published": "2025-10-23T05:42:14Z",
+   "year": 114,
+   "order": 1,
+   "term": "114上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "Z5KqgqqtnOQ",
+   "title": "【10/02 游自達教授&黃琡懿老師研習回顧精華】Ep.2- 加減互逆關係的理解與解題",
+   "published": "2025-10-23T05:35:44Z",
+   "year": 114,
+   "order": 1,
+   "term": "114上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "OswP1QjgnS4",
+   "title": "【10/02 游自達教授&黃琡懿老師研習回顧精華】Ep.1- 解題中學生的思考與對話",
+   "published": "2025-10-23T05:34:21Z",
+   "year": 114,
+   "order": 1,
+   "term": "114上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "xv-oyB5b8ec",
+   "title": "【9/18 許大偉老師研習回顧精華】Ep.6- 利用電子書工具快速進行評量",
+   "published": "2025-10-16T06:56:42Z",
+   "year": 114,
+   "order": 1,
+   "term": "114上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "0KqZjeC_I5I",
+   "title": "【9/18 許大偉老師研習回顧精華】Ep.5- 使用google簡報進行互動操作",
+   "published": "2025-10-16T06:55:12Z",
+   "year": 114,
+   "order": 1,
+   "term": "114上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "KSBtmNQ_WGM",
+   "title": "【9/18 許大偉老師研習回顧精華】Ep.4- 如何讓學生學會數學規律",
+   "published": "2025-10-16T06:53:22Z",
+   "year": 114,
+   "order": 1,
+   "term": "114上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "fKH34bevTjY",
+   "title": "【9/18 許大偉老師研習回顧精華】Ep.3- 利用實體與電子教具學會間隔問題",
+   "published": "2025-10-16T06:52:03Z",
+   "year": 114,
+   "order": 1,
+   "term": "114上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "zITHU5q07-8",
+   "title": "【9/18 許大偉老師研習回顧精華】Ep.2- 如何利用NotebookLM備課",
+   "published": "2025-10-16T06:51:03Z",
+   "year": 114,
+   "order": 1,
+   "term": "114上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "vASs-Q4XpWE",
+   "title": "【9/18 許大偉老師研習回顧精華】Ep.1- 教學流程解析",
+   "published": "2025-10-16T06:44:05Z",
+   "year": 114,
+   "order": 1,
+   "term": "114上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "IhPJyNf5R9U",
+   "title": "【10/4 謝堅教授研習回顧精華】Ep2.-乘除問題與比的問題",
+   "published": "2025-10-07T10:41:42Z",
+   "year": 114,
+   "order": 1,
+   "term": "114上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "NQ29rL4euAc",
+   "title": "【10/4 謝堅教授研習回顧精華】Ep3.-認識比與比值",
+   "published": "2025-10-07T10:38:27Z",
+   "year": 114,
+   "order": 1,
+   "term": "114上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "0M8K7XOsQXo",
+   "title": "【10/4 謝堅教授研習回顧精華】Ep4.-比與比值一樣嗎？",
+   "published": "2025-10-07T10:37:02Z",
+   "year": 114,
+   "order": 1,
+   "term": "114上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "k0Cr9bdGASw",
+   "title": "【10/4 謝堅教授研習回顧精華】Ep5.-最簡單整數比",
+   "published": "2025-10-07T10:33:58Z",
+   "year": 114,
+   "order": 1,
+   "term": "114上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "-jl9Rrr4O2c",
+   "title": "【10/4 謝堅教授研習回顧精華】Ep6.-比、比值、基準量與比較量概念一樣嗎？",
+   "published": "2025-10-07T10:29:50Z",
+   "year": 114,
+   "order": 1,
+   "term": "114上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "CMrrj8BliGg",
+   "title": "【10/4 謝堅教授研習回顧精華】Ep.1- 基準量與比較量的問題",
+   "published": "2025-10-07T10:29:17Z",
+   "year": 114,
+   "order": 1,
+   "term": "114上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "rLc6FA4IdmA",
+   "title": "【10/4 謝堅教授研習回顧精華】Ep7.-幾倍與比值的關係",
+   "published": "2025-10-07T10:28:23Z",
+   "year": 114,
+   "order": 1,
+   "term": "114上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "bsxCnUjrDQo",
+   "title": "【9/27 詹婉華老師研習回顧精華】Ep.8- 運用數學素養導向評量(單元內評量)",
+   "published": "2025-10-07T10:00:34Z",
+   "year": 114,
+   "order": 1,
+   "term": "114上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "hPFmU5Zaelc",
+   "title": "【9/27 詹婉華老師研習回顧精華】Ep.10- 如何設計數學素養導向評量",
+   "published": "2025-10-07T09:59:51Z",
+   "year": 114,
+   "order": 1,
+   "term": "114上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "rBYs18iRiJs",
+   "title": "【9/27 詹婉華老師研習回顧精華】Ep.7- 運用數學素養導向評量(定期評量)",
+   "published": "2025-10-07T09:57:59Z",
+   "year": 114,
+   "order": 1,
+   "term": "114上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "z3vwh5bXX1A",
+   "title": "【9/27 詹婉華老師研習回顧精華】Ep.9- 建構反應題參考資料",
+   "published": "2025-10-07T09:57:29Z",
+   "year": 114,
+   "order": 1,
+   "term": "114上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "_fiRKqBAcns",
+   "title": "【9/27 詹婉華老師研習回顧精華】Ep.6- 探討數學素養評量",
+   "published": "2025-10-07T09:49:41Z",
+   "year": 114,
+   "order": 1,
+   "term": "114上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "YwUTNpbELUw",
+   "title": "【9/27 詹婉華老師研習回顧精華】Ep.5- 國中會考數學非選題",
+   "published": "2025-10-07T09:41:58Z",
+   "year": 114,
+   "order": 1,
+   "term": "114上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "S2xh1ldBe5M",
+   "title": "【9/27 詹婉華老師研習回顧精華】Ep.3-建構反應題的評核規範(例一)",
+   "published": "2025-10-07T09:40:16Z",
+   "year": 114,
+   "order": 1,
+   "term": "114上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "kvmkm66JFtE",
+   "title": "【9/27 詹婉華老師研習回顧精華】Ep.4- 建構反應題的評核規範(例二)",
+   "published": "2025-10-07T09:38:36Z",
+   "year": 114,
+   "order": 1,
+   "term": "114上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "LPbTkmrlxB0",
+   "title": "【9/27 詹婉華老師研習回顧精華】Ep.2- 認識建構反應題",
+   "published": "2025-10-07T09:35:30Z",
+   "year": 114,
+   "order": 1,
+   "term": "114上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "aMn37ytHk7o",
+   "title": "【9/27 詹婉華老師研習回顧精華】Ep.1- 一起動手做建構反應題",
+   "published": "2025-10-07T09:26:02Z",
+   "year": 114,
+   "order": 1,
+   "term": "114上學期"
+  },
+  {
+   "subject": "自然",
+   "id": "BXsFiF5H8p0",
+   "title": "114翰林數位研習：AI掀教學革命，備課神隊友怎麼選？",
+   "published": "2025-10-03T10:01:05Z",
+   "year": 114,
+   "order": 1,
+   "term": "114上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "fPBo86tnL_g",
+   "title": "【8/25 胡錦芳老師研習回顧精華】Ep.6 - 素養導向的評量設計",
+   "published": "2025-09-01T07:25:33Z",
+   "year": 114,
+   "order": 1,
+   "term": "114上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "GRYDPp2fEII",
+   "title": "【8/25 胡錦芳老師研習回顧精華】Ep.4 - 有素養的數學評量",
+   "published": "2025-09-01T07:24:56Z",
+   "year": 114,
+   "order": 1,
+   "term": "114上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "Wz1Jd6v8KYo",
+   "title": "【8/25 胡錦芳老師研習回顧精華】Ep.5 - 素養評量專書介紹",
+   "published": "2025-09-01T07:23:55Z",
+   "year": 114,
+   "order": 1,
+   "term": "114上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "it0W5zFMvgQ",
+   "title": "【8/25 胡錦芳老師研習回顧精華】Ep.3 - 教學現場對素養評量的認知",
+   "published": "2025-09-01T07:20:45Z",
+   "year": 114,
+   "order": 1,
+   "term": "114上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "NgR-jCDcQzY",
+   "title": "【8/25 胡錦芳老師研習回顧精華】Ep.2 什麼是素養評量？",
+   "published": "2025-09-01T07:17:24Z",
+   "year": 114,
+   "order": 1,
+   "term": "114上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "C_5X1DIqMyI",
+   "title": "【8/25 胡錦芳老師研習回顧精華】Ep.1- 認識建構反應題",
+   "published": "2025-09-01T06:58:38Z",
+   "year": 114,
+   "order": 1,
+   "term": "114上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "0Vpl_th05Hs",
+   "title": "【8/18朱志青老師研習回顧精華】Ep.7-公倍數與公因數的解題",
+   "published": "2025-08-29T07:47:12Z",
+   "year": 114,
+   "order": 0,
+   "term": "114暑假"
+  },
+  {
+   "subject": "數學",
+   "id": "B3iUahO-A-A",
+   "title": "【8/18朱志青老師研習回顧精華】Ep.6-倍因數的關係與解題",
+   "published": "2025-08-29T07:44:43Z",
+   "year": 114,
+   "order": 0,
+   "term": "114暑假"
+  },
+  {
+   "subject": "數學",
+   "id": "38eNP-E7p90",
+   "title": "【8/18朱志青老師研習回顧精華】Ep.5-找因數",
+   "published": "2025-08-29T07:42:21Z",
+   "year": 114,
+   "order": 0,
+   "term": "114暑假"
+  },
+  {
+   "subject": "數學",
+   "id": "dwko37E18kA",
+   "title": "【8/18朱志青老師研習回顧精華】Ep.4-認識因數",
+   "published": "2025-08-29T07:31:37Z",
+   "year": 114,
+   "order": 0,
+   "term": "114暑假"
+  },
+  {
+   "subject": "數學",
+   "id": "BGTfo-O4IXA",
+   "title": "【8/18朱志青老師研習回顧精華】Ep.3-找出2、5、10、3的倍數",
+   "published": "2025-08-29T07:29:11Z",
+   "year": 114,
+   "order": 0,
+   "term": "114暑假"
+  },
+  {
+   "subject": "數學",
+   "id": "wdUbj2J96E0",
+   "title": "【8/18朱志青老師研習回顧精華】Ep.2-判別倍數",
+   "published": "2025-08-29T07:26:02Z",
+   "year": 114,
+   "order": 0,
+   "term": "114暑假"
+  },
+  {
+   "subject": "數學",
+   "id": "5fvs4xlYmhw",
+   "title": "【8/18朱志青老師研習回顧精華】Ep.1-認識倍數",
+   "published": "2025-08-29T07:20:42Z",
+   "year": 114,
+   "order": 0,
+   "term": "114暑假"
+  },
+  {
+   "subject": "國語",
+   "id": "MaI78aV2o0k",
+   "title": "114國語研習【低中高年級】從課文出發的語文遊戲_以高年級課文為例 (講師:林彥佑 老師)",
+   "published": "2025-08-27T00:57:38Z",
+   "year": 114,
+   "order": 0,
+   "term": "114暑假"
+  },
+  {
+   "subject": "國語",
+   "id": "FWdMDtzI5Ac",
+   "title": "114國語研習【低中高年級】開學前備課：詩歌怎麼教 (講師:許育健 教授)",
+   "published": "2025-08-26T10:30:21Z",
+   "year": 114,
+   "order": 0,
+   "term": "114暑假"
+  },
+  {
+   "subject": "社會",
+   "id": "VMwW148D6nU",
+   "title": "【114翰林社會】五年級線上共備-王郁雅老師",
+   "published": "2025-08-26T03:01:53Z",
+   "year": 114,
+   "order": 0,
+   "term": "114暑假"
+  },
+  {
+   "subject": "社會",
+   "id": "EXFJRR7J-_A",
+   "title": "【114翰林社會】六年級第1~3單元線上共備-張崴耑老師",
+   "published": "2025-08-25T10:19:49Z",
+   "year": 114,
+   "order": 0,
+   "term": "114暑假"
+  },
+  {
+   "subject": "社會",
+   "id": "haGymjqyzh8",
+   "title": "【114翰林社會】六年級第4~5單元線上共備-林江臺主任",
+   "published": "2025-08-25T09:58:42Z",
+   "year": 114,
+   "order": 0,
+   "term": "114暑假"
+  },
+  {
+   "subject": "自然",
+   "id": "tMvxgxejF5E",
+   "title": "翰林主題研習：盧俊良帶您一起探索國小植物教學，從生活出發",
+   "published": "2025-08-21T05:45:38Z",
+   "year": 114,
+   "order": 0,
+   "term": "114暑假"
+  },
+  {
+   "subject": "自然",
+   "id": "Cdxw2Ol4YiU",
+   "title": "翰林主題研習：陳民峰老師帶您一起「蟲」新認識你",
+   "published": "2025-05-15T05:48:20Z",
+   "year": 113,
+   "order": 3,
+   "term": "113下學期"
+  },
+  {
+   "subject": "自然",
+   "id": "ij69CO2RKSI",
+   "title": "《115翰林自然共備研習》六下第三單元－寰宇永續護地球",
+   "published": "2025-04-24T12:09:04Z",
+   "year": 113,
+   "order": 3,
+   "term": "113下學期"
+  },
+  {
+   "subject": "國語",
+   "id": "EfD_tbkhUxU",
+   "title": "【翰林國語線上研習】探究文本中的情緒素養(翁暄睿老師)",
+   "published": "2025-04-24T06:26:35Z",
+   "year": 113,
+   "order": 3,
+   "term": "113下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "exMVKCtwFuM",
+   "title": "數學桌遊研習課程回顧-黃峰文老師 幾何騎士出任務Ep.4",
+   "published": "2025-04-23T08:54:39Z",
+   "year": 113,
+   "order": 3,
+   "term": "113下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "XawzmDmSA84",
+   "title": "數學桌遊研習課程回顧-黃峰文老師 幾何騎士出任務Ep.3",
+   "published": "2025-04-23T08:53:02Z",
+   "year": 113,
+   "order": 3,
+   "term": "113下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "zKQlnw1Y-g0",
+   "title": "數學桌遊研習課程回顧-黃峰文老師 幾何騎士出任務Ep.2",
+   "published": "2025-04-23T08:41:26Z",
+   "year": 113,
+   "order": 3,
+   "term": "113下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "aPvQABBZNkU",
+   "title": "數學桌遊研習課程回顧-黃峰文老師 幾何騎士出任務Ep.1",
+   "published": "2025-04-23T08:39:51Z",
+   "year": 113,
+   "order": 3,
+   "term": "113下學期"
+  },
+  {
+   "subject": "社會",
+   "id": "xjEeO-Krawc",
+   "title": "【翰林社會】AI助攻社會課！創意融入歷史與家鄉—林穎俊老師",
+   "published": "2025-04-01T13:15:19Z",
+   "year": 113,
+   "order": 3,
+   "term": "113下學期"
+  },
+  {
+   "subject": "健體",
+   "id": "a9aQp3yU_H8",
+   "title": "【翰林健體研習】腰痠背痛好不了？物理治療師教您如何保養（梁育誠治療師）",
+   "published": "2025-03-06T06:59:55Z",
+   "year": 113,
+   "order": 3,
+   "term": "113下學期"
+  },
+  {
+   "subject": "自然",
+   "id": "8pGlSkrEsWY",
+   "title": "《翰林xLIS寒假主題研習》四下第四單元 能源與電路",
+   "published": "2025-02-12T03:05:47Z",
+   "year": 113,
+   "order": 3,
+   "term": "113下學期"
+  },
+  {
+   "subject": "自然",
+   "id": "Qr8L32-fJHE",
+   "title": "《翰林xLIS寒假主題研習》三下第二單元 千變萬化的水",
+   "published": "2025-02-12T03:05:03Z",
+   "year": 113,
+   "order": 3,
+   "term": "113下學期"
+  },
+  {
+   "subject": "國語",
+   "id": "Of1AoP2Gw84",
+   "title": "【翰林國語X綜合活動研習】Super power for SEL「語」孩子共築情緒素養力",
+   "published": "2025-02-11T09:42:10Z",
+   "year": 113,
+   "order": 3,
+   "term": "113下學期"
+  },
+  {
+   "subject": "綜合",
+   "id": "Of1AoP2Gw84",
+   "title": "【翰林國語X綜合活動研習】Super power for SEL「語」孩子共築情緒素養力",
+   "published": "2025-02-11T09:42:10Z",
+   "year": 113,
+   "order": 3,
+   "term": "113下學期"
+  },
+  {
+   "subject": "社會",
+   "id": "xY6uKebQnO8",
+   "title": "【翰林社會】114六下線上共備-張崴耑老師",
+   "published": "2025-02-10T10:13:31Z",
+   "year": 113,
+   "order": 2,
+   "term": "113寒假"
+  },
+  {
+   "subject": "數學",
+   "id": "0Dz-GKTf9bc",
+   "title": "【謝堅教授六下備課研習】可能性",
+   "published": "2025-02-10T01:31:43Z",
+   "year": 113,
+   "order": 2,
+   "term": "113寒假"
+  },
+  {
+   "subject": "數學",
+   "id": "hvWxVN6aR4E",
+   "title": "【謝堅教授六下備課研習】平均問題",
+   "published": "2025-02-10T01:29:01Z",
+   "year": 113,
+   "order": 2,
+   "term": "113寒假"
+  },
+  {
+   "subject": "數學",
+   "id": "DIsyer6Ps3A",
+   "title": "【謝堅教授六下備課研習】圓與扇形面積",
+   "published": "2025-02-10T01:26:48Z",
+   "year": 113,
+   "order": 2,
+   "term": "113寒假"
+  },
+  {
+   "subject": "數學",
+   "id": "KEIzkqObi6Y",
+   "title": "【謝堅教授六下備課研習】學力檢測易錯題",
+   "published": "2025-02-10T01:24:57Z",
+   "year": 113,
+   "order": 2,
+   "term": "113寒假"
+  },
+  {
+   "subject": "數學",
+   "id": "lRDIBG40DfM",
+   "title": "【謝堅教授六下備課研習】年齡問題",
+   "published": "2025-02-10T01:23:46Z",
+   "year": 113,
+   "order": 2,
+   "term": "113寒假"
+  },
+  {
+   "subject": "數學",
+   "id": "Szlm3LL6akU",
+   "title": "【謝堅教授六下備課研習】 速率",
+   "published": "2025-02-10T01:22:12Z",
+   "year": 113,
+   "order": 2,
+   "term": "113寒假"
+  },
+  {
+   "subject": "數學",
+   "id": "9hM2wjGCf_s",
+   "title": "【謝堅教授六下備課研習】追趕問題",
+   "published": "2025-02-10T01:21:36Z",
+   "year": 113,
+   "order": 2,
+   "term": "113寒假"
+  },
+  {
+   "subject": "數學",
+   "id": "CUrG4X8T8oY",
+   "title": "【謝堅教授六下備課研習】小數與分數的四則運算",
+   "published": "2025-02-10T01:12:15Z",
+   "year": 113,
+   "order": 2,
+   "term": "113寒假"
+  },
+  {
+   "subject": "綜合",
+   "id": "OzCJYxzjLfg",
+   "title": "【翰林綜合活動研習】超好用獎勵制度大公開（小彧兒老師）",
+   "published": "2025-02-07T09:34:37Z",
+   "year": 113,
+   "order": 2,
+   "term": "113寒假"
+  },
+  {
+   "subject": "自然",
+   "id": "LuSSIzoPXY8",
+   "title": "《113下自然DIY研習》用隨手可得的材料做科學玩具X蟲蟲老師",
+   "published": "2025-02-06T08:53:28Z",
+   "year": 113,
+   "order": 2,
+   "term": "113寒假"
+  },
+  {
+   "subject": "自然",
+   "id": "wU7ZbNnABes",
+   "title": "《115翰林自然共備研習》六下第二單元－生活中的聲音",
+   "published": "2025-02-06T08:31:53Z",
+   "year": 113,
+   "order": 2,
+   "term": "113寒假"
+  },
+  {
+   "subject": "自然",
+   "id": "6EAqDvj_nPI",
+   "title": "《115翰林自然共備研習》六下第一單元－簡單機械",
+   "published": "2025-02-06T08:28:51Z",
+   "year": 113,
+   "order": 2,
+   "term": "113寒假"
+  },
+  {
+   "subject": "國語",
+   "id": "4tmAzt_yce0",
+   "title": "113國語線上研習【魔法ㄨˇ功，圖文AI修煉─好學好玩的國語數位教學】周淑惠老師",
+   "published": "2024-12-12T15:23:19Z",
+   "year": 113,
+   "order": 1,
+   "term": "113上學期"
+  },
+  {
+   "subject": "綜合",
+   "id": "EZ5MlXkWA40",
+   "title": "【翰林綜合活動研習】我們與融合教育的距離—和小星星一起學習不落單（賴婉甄老師）",
+   "published": "2024-11-28T07:47:25Z",
+   "year": 113,
+   "order": 1,
+   "term": "113上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "kxqDt13hzAs",
+   "title": "【謝堅教授六上備課研習】怎樣解題",
+   "published": "2024-10-28T01:51:52Z",
+   "year": 113,
+   "order": 1,
+   "term": "113上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "HxgFEtgpWf0",
+   "title": "【謝堅教授六上備課研習】放大、縮小與比例尺",
+   "published": "2024-10-28T01:51:44Z",
+   "year": 113,
+   "order": 1,
+   "term": "113上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "KdmigooW0ZU",
+   "title": "【謝堅教授六上備課研習】基準量與比較量",
+   "published": "2024-10-28T01:50:51Z",
+   "year": 113,
+   "order": 1,
+   "term": "113上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "w88j-n6MCug",
+   "title": "【謝堅教授六上備課研習】圓周率",
+   "published": "2024-10-28T01:50:12Z",
+   "year": 113,
+   "order": 1,
+   "term": "113上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "LkQN7w7jCLs",
+   "title": "【謝堅教授六上備課研習】比與比值",
+   "published": "2024-10-28T01:46:31Z",
+   "year": 113,
+   "order": 1,
+   "term": "113上學期"
+  },
+  {
+   "subject": "自然",
+   "id": "WVzU4siFKGo",
+   "title": "《115翰林自然共備研習》六上第四單元－電磁與生活",
+   "published": "2024-10-18T15:47:59Z",
+   "year": 113,
+   "order": 1,
+   "term": "113上學期"
+  },
+  {
+   "subject": "自然",
+   "id": "aZlq50tnyJ0",
+   "title": "《115翰林自然共備研習》六上第三單元－發現大地的奧祕",
+   "published": "2024-10-17T08:41:23Z",
+   "year": 113,
+   "order": 1,
+   "term": "113上學期"
+  },
+  {
+   "subject": "自然",
+   "id": "gO-cgq0w-zY",
+   "title": "《115翰林自然共備研習》六上第二單元－多變的天氣",
+   "published": "2024-09-20T06:54:40Z",
+   "year": 113,
+   "order": 1,
+   "term": "113上學期"
+  },
+  {
+   "subject": "自然",
+   "id": "E20724tek9k",
+   "title": "《115翰林自然共備研習》六上第一單元   熱的影響與傳播",
+   "published": "2024-09-19T06:13:22Z",
+   "year": 113,
+   "order": 1,
+   "term": "113上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "ghqfhsL7pac",
+   "title": "【研習精華】領域展開『倍因迴戰』桌遊奇談-黃峰文老師",
+   "published": "2024-09-10T00:00:35Z",
+   "year": 113,
+   "order": 1,
+   "term": "113上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "6CDTDTXrrT8",
+   "title": "【研習精華】豁然開朗的數位數學教學-2上加減應用",
+   "published": "2024-09-02T05:35:03Z",
+   "year": 113,
+   "order": 1,
+   "term": "113上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "yBQATMmablY",
+   "title": "【研習精華】豁然開朗的數位數學教學-2上乘法",
+   "published": "2024-09-02T05:34:48Z",
+   "year": 113,
+   "order": 1,
+   "term": "113上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "pWIdca5i5aw",
+   "title": "【謝堅教授六上備課研習】比和比值",
+   "published": "2024-08-28T09:58:02Z",
+   "year": 113,
+   "order": 0,
+   "term": "113暑假"
+  },
+  {
+   "subject": "數學",
+   "id": "TfWjKDqxCBA",
+   "title": "【謝堅教授六上備課研習】最大公因數和最小公倍數",
+   "published": "2024-08-28T09:56:43Z",
+   "year": 113,
+   "order": 0,
+   "term": "113暑假"
+  },
+  {
+   "subject": "國語",
+   "id": "zX5uf6xt4kA",
+   "title": "113國語暑期研習【中年級】讀寫有方法，說明文輕鬆學(講師:林璟芳 老師)",
+   "published": "2024-08-27T01:25:27Z",
+   "year": 113,
+   "order": 0,
+   "term": "113暑假"
+  },
+  {
+   "subject": "自然",
+   "id": "yr4SjHiZS2g",
+   "title": "《113翰林暑期研習》自然教學新選擇：Padlet實戰應用",
+   "published": "2024-08-25T23:00:33Z",
+   "year": 113,
+   "order": 0,
+   "term": "113暑假"
+  },
+  {
+   "subject": "綜合",
+   "id": "7XukovtTEnM",
+   "title": "【翰林綜合活動研習】主題：班級經營好『特』別（賴婉甄老師）",
+   "published": "2024-08-23T07:14:24Z",
+   "year": 113,
+   "order": 0,
+   "term": "113暑假"
+  },
+  {
+   "subject": "國語",
+   "id": "70vuketinOA",
+   "title": "113國語暑期研習【低年級】備課有效率  教學好容易(講師:葉惠貞老師)",
+   "published": "2024-08-22T01:00:03Z",
+   "year": 113,
+   "order": 0,
+   "term": "113暑假"
+  },
+  {
+   "subject": "社會",
+   "id": "B1P7m0xE_Vw",
+   "title": "【翰林社會】分組合作學習在社會科教學的應用-張茵茵、楊美玲老師",
+   "published": "2024-08-20T06:23:09Z",
+   "year": 113,
+   "order": 0,
+   "term": "113暑假"
+  },
+  {
+   "subject": "社會",
+   "id": "abB30WYSVMY",
+   "title": "【翰林社會】六年級線上共備-張崴耑老師",
+   "published": "2024-08-20T01:56:35Z",
+   "year": 113,
+   "order": 0,
+   "term": "113暑假"
+  },
+  {
+   "subject": "社會",
+   "id": "pyvnpbvz8tU",
+   "title": "【翰林社會】五上線上共備-王郁雅、張崴耑老師",
+   "published": "2024-08-19T08:57:20Z",
+   "year": 113,
+   "order": 0,
+   "term": "113暑假"
+  },
+  {
+   "subject": "國語",
+   "id": "3EjRzW38rrM",
+   "title": "113國語暑期研習【高年級】議論文本和古典詩文的教學攻略 (講師:蔡藍儐 老師)",
+   "published": "2024-08-19T01:00:02Z",
+   "year": 113,
+   "order": 0,
+   "term": "113暑假"
+  },
+  {
+   "subject": "數學",
+   "id": "I0UuxUyy9Pk",
+   "title": "【鍾靜教授研習精華】數學素養導向評量實施的提醒",
+   "published": "2024-05-05T13:30:30Z",
+   "year": 112,
+   "order": 3,
+   "term": "112下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "eGXtdZLLsxc",
+   "title": "【鍾靜教授研習精華】數學素養導向評量的啟動與落實",
+   "published": "2024-05-05T13:30:27Z",
+   "year": 112,
+   "order": 3,
+   "term": "112下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "x7Ab5f9tww4",
+   "title": "【鍾靜教授研習精華】數學課堂的評量與教學整合",
+   "published": "2024-05-05T13:30:24Z",
+   "year": 112,
+   "order": 3,
+   "term": "112下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "IwwHr-gz4Vo",
+   "title": "【鍾靜教授研習精華】建構反應題與學生解題表現",
+   "published": "2024-05-05T13:30:21Z",
+   "year": 112,
+   "order": 3,
+   "term": "112下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "pNWBJNRhrc8",
+   "title": "【鍾靜教授研習精華】建構反應題的評量時機",
+   "published": "2024-05-05T13:30:17Z",
+   "year": 112,
+   "order": 3,
+   "term": "112下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "V5w8IFGETwg",
+   "title": "【鍾靜教授研習精華】數學素養評量導向的設計",
+   "published": "2024-05-05T13:30:14Z",
+   "year": 112,
+   "order": 3,
+   "term": "112下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "lDMrUtPz-cE",
+   "title": "【鍾靜教授研習精華】建構反應題說明－擴展反應題",
+   "published": "2024-05-05T13:30:11Z",
+   "year": 112,
+   "order": 3,
+   "term": "112下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "j3M-67EP7zs",
+   "title": "【鍾靜教授研習精華】建構反應題的評量特質",
+   "published": "2024-05-05T13:30:08Z",
+   "year": 112,
+   "order": 3,
+   "term": "112下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "zIUEgSyxiOw",
+   "title": "【鍾靜教授研習精華】素養評量與建構反應題",
+   "published": "2024-05-05T13:30:05Z",
+   "year": 112,
+   "order": 3,
+   "term": "112下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "OmIgfohWdRM",
+   "title": "【鍾靜教授研習精華】十二年國教數學（核心）素養",
+   "published": "2024-05-05T13:30:02Z",
+   "year": 112,
+   "order": 3,
+   "term": "112下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "JxbSUK4Z66k",
+   "title": "【鍾靜教授研習精華】素養評量的迷思與困難",
+   "published": "2024-05-05T13:29:59Z",
+   "year": 112,
+   "order": 3,
+   "term": "112下學期"
+  },
+  {
+   "subject": "健體",
+   "id": "gIHCKErRp9M",
+   "title": "【翰林健體研習】有氧動起來，腰痠背痛BYE（邱兒老師）",
+   "published": "2024-05-02T10:38:11Z",
+   "year": 112,
+   "order": 3,
+   "term": "112下學期"
+  },
+  {
+   "subject": "社會",
+   "id": "YPXmc4OShTY",
+   "title": "【翰林社會】作者 VS 教學者：從教材編撰→教學現場的分享 ★張崴耑老師",
+   "published": "2024-05-01T15:33:40Z",
+   "year": 112,
+   "order": 3,
+   "term": "112下學期"
+  },
+  {
+   "subject": "社會",
+   "id": "7R4BLOC5vk0",
+   "title": "【翰林社會】作者 VS 教學者：從教材編撰→教學現場的分享 ★林江臺主任",
+   "published": "2024-05-01T14:05:42Z",
+   "year": 112,
+   "order": 3,
+   "term": "112下學期"
+  },
+  {
+   "subject": "自然",
+   "id": "m7v_HEYemCw",
+   "title": "《翰林研習精華》翰林5下CH4螞蟻實驗怎麼教？",
+   "published": "2024-04-28T17:01:00Z",
+   "year": 112,
+   "order": 3,
+   "term": "112下學期"
+  },
+  {
+   "subject": "自然",
+   "id": "lyyRZG3318o",
+   "title": "《115翰林自然共備研習》五下第四單元   揭祕動物的世界",
+   "published": "2024-04-25T09:55:37Z",
+   "year": 112,
+   "order": 3,
+   "term": "112下學期"
+  },
+  {
+   "subject": "自然",
+   "id": "Q3BjwmtqhCE",
+   "title": "《115翰林自然共備研習》五下第三單元   防止生鏽與保存食物",
+   "published": "2024-04-15T15:58:46Z",
+   "year": 112,
+   "order": 3,
+   "term": "112下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "H8JN60CfIxM",
+   "title": "【謝堅教授研習精華】六年級學力檢測易錯題",
+   "published": "2024-03-25T07:35:53Z",
+   "year": 112,
+   "order": 3,
+   "term": "112下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "vT0heqcDWXY",
+   "title": "【謝堅教授研習精華】「相當於」的問題",
+   "published": "2024-03-25T07:35:39Z",
+   "year": 112,
+   "order": 3,
+   "term": "112下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "2CNCfND4CjA",
+   "title": "【謝堅教授研習精華】放大、縮小與比例尺",
+   "published": "2024-03-25T07:35:36Z",
+   "year": 112,
+   "order": 3,
+   "term": "112下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "8IgXU8ejhJ0",
+   "title": "【謝堅教授研習精華】圓周率",
+   "published": "2024-03-25T07:35:31Z",
+   "year": 112,
+   "order": 3,
+   "term": "112下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "3MLqVJKGv30",
+   "title": "【謝堅教授研習精華】認識比率",
+   "published": "2024-03-25T07:35:27Z",
+   "year": 112,
+   "order": 3,
+   "term": "112下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "e69vG5eTLjg",
+   "title": "【謝堅教授研習精華】基準量與比較量",
+   "published": "2024-03-25T07:35:25Z",
+   "year": 112,
+   "order": 3,
+   "term": "112下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "JW03L_kLSkc",
+   "title": "【謝堅教授研習精華】最簡單整數比",
+   "published": "2024-03-25T07:35:23Z",
+   "year": 112,
+   "order": 3,
+   "term": "112下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "M2108KQ_B60",
+   "title": "【謝堅教授研習精華】如何引入比值的概念",
+   "published": "2024-03-25T07:35:20Z",
+   "year": 112,
+   "order": 3,
+   "term": "112下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "0m95Ky7abfc",
+   "title": "【謝堅教授研習精華】比和比值的差異",
+   "published": "2024-03-25T07:35:18Z",
+   "year": 112,
+   "order": 3,
+   "term": "112下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "Rt1921VdMTg",
+   "title": "【謝堅教授研習精華】認識比的概念",
+   "published": "2024-03-25T07:35:14Z",
+   "year": 112,
+   "order": 3,
+   "term": "112下學期"
+  },
+  {
+   "subject": "綜合",
+   "id": "H72z_ClyPLs",
+   "title": "【翰林綜合活動研習】機智應對，有教無「累」－老師要知道的法律自保課（黃慧瑜老師）",
+   "published": "2024-03-06T07:12:23Z",
+   "year": 112,
+   "order": 3,
+   "term": "112下學期"
+  },
+  {
+   "subject": "綜合",
+   "id": "dyCto9Ewk3M",
+   "title": "【翰林綜合活動研習】溫柔而堅定的班級經營心法（賴婉甄老師）",
+   "published": "2024-02-22T10:54:51Z",
+   "year": 112,
+   "order": 3,
+   "term": "112下學期"
+  },
+  {
+   "subject": "綜合",
+   "id": "Ce61LbLT5es",
+   "title": "【翰林綜合活動研習】如何與家長成為教育合夥人—親師溝通(聯絡簿／LINE互動祕訣) （講師：小ㄩˋ兒老師）",
+   "published": "2024-02-21T09:33:47Z",
+   "year": 112,
+   "order": 3,
+   "term": "112下學期"
+  },
+  {
+   "subject": "自然",
+   "id": "y0i7lA56CZs",
+   "title": "《115翰林自然共備研習》五下第二單元－空氣與燃燒",
+   "published": "2024-02-07T14:15:25Z",
+   "year": 112,
+   "order": 2,
+   "term": "112寒假"
+  },
+  {
+   "subject": "自然",
+   "id": "fX1vnj2OKnI",
+   "title": "《112翰林寒假研習》讓學生愛上自然－將「環境教育」實踐於國小自然教學",
+   "published": "2024-02-07T13:01:42Z",
+   "year": 112,
+   "order": 2,
+   "term": "112寒假"
+  },
+  {
+   "subject": "自然",
+   "id": "tr779aT-08o",
+   "title": "《115翰林自然共備研習》五下第一單元－探索星空的奧祕",
+   "published": "2024-02-07T12:58:25Z",
+   "year": 112,
+   "order": 2,
+   "term": "112寒假"
+  },
+  {
+   "subject": "國語",
+   "id": "oR1_v5Ek7Ho",
+   "title": "【翰林國語線上研習】文本導向的閱讀教學：議論文本為例—許育健教授",
+   "published": "2024-02-07T09:29:33Z",
+   "year": 112,
+   "order": 2,
+   "term": "112寒假"
+  },
+  {
+   "subject": "綜合",
+   "id": "yeE7QKAempM",
+   "title": "【翰林綜合活動研習】如何有效處理班級特殊學生—教學案例實際分享（黃慧瑜老師）",
+   "published": "2023-12-19T09:12:40Z",
+   "year": 112,
+   "order": 1,
+   "term": "112上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "4Nx1t4F275U",
+   "title": "【游自達教授研習精華】生活情境連結與四則解題",
+   "published": "2023-12-19T03:52:34Z",
+   "year": 112,
+   "order": 1,
+   "term": "112上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "4FegYGWKOQg",
+   "title": "【游自達教授研習精華】整數四則的教材分析",
+   "published": "2023-12-19T03:52:31Z",
+   "year": 112,
+   "order": 1,
+   "term": "112上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "8XP0gRtQsVA",
+   "title": "【游自達教授研習精華】整數四則的學習與教材安排",
+   "published": "2023-12-19T03:52:28Z",
+   "year": 112,
+   "order": 1,
+   "term": "112上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "PUqZC7OODpc",
+   "title": "【游自達教授研習精華】四則混合問題的挑戰",
+   "published": "2023-12-19T03:52:25Z",
+   "year": 112,
+   "order": 1,
+   "term": "112上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "FriBjg_Uuzk",
+   "title": "【游自達教授研習精華】四則混合問題的學習發展",
+   "published": "2023-12-19T03:52:22Z",
+   "year": 112,
+   "order": 1,
+   "term": "112上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "RkT3wkxP5ww",
+   "title": "【游自達教授研習精華】四則問題的學習脈絡",
+   "published": "2023-12-19T03:52:18Z",
+   "year": 112,
+   "order": 1,
+   "term": "112上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "uC1FSbgsUpc",
+   "title": "【游自達教授研習精華】常見的學生困難樣態",
+   "published": "2023-12-19T03:52:14Z",
+   "year": 112,
+   "order": 1,
+   "term": "112上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "4MIc860UUB8",
+   "title": "【謝堅教授研習精華】把算式看成已知數",
+   "published": "2023-12-11T01:55:59Z",
+   "year": 112,
+   "order": 1,
+   "term": "112上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "0aiTK4PPQkQ",
+   "title": "【謝堅教授研習精華】列式的教學致勝關鍵",
+   "published": "2023-12-11T01:55:54Z",
+   "year": 112,
+   "order": 1,
+   "term": "112上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "4330VMT1Npk",
+   "title": "【謝堅教授研習精華】小數的教學致勝關鍵",
+   "published": "2023-12-11T01:55:47Z",
+   "year": 112,
+   "order": 1,
+   "term": "112上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "3FVcm3YScWE",
+   "title": "【謝堅教授研習精華】分數的教學致勝關鍵(二)",
+   "published": "2023-12-11T01:55:41Z",
+   "year": 112,
+   "order": 1,
+   "term": "112上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "UutEHDFVbsw",
+   "title": "【謝堅教授研習精華】分數的教學致勝關鍵(一)",
+   "published": "2023-12-11T01:55:29Z",
+   "year": 112,
+   "order": 1,
+   "term": "112上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "6tSQ09MRjF0",
+   "title": "【謝堅教授研習精華】教學時具體物的使用",
+   "published": "2023-12-11T01:55:17Z",
+   "year": 112,
+   "order": 1,
+   "term": "112上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "mXPutmuFD9k",
+   "title": "【鍾靜教授研習精華】認識建構反應題",
+   "published": "2023-11-27T04:00:23Z",
+   "year": 112,
+   "order": 1,
+   "term": "112上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "doKWzk2Uads",
+   "title": "【鍾靜教授研習精華】為什麼重視課室評量？",
+   "published": "2023-11-27T04:00:14Z",
+   "year": 112,
+   "order": 1,
+   "term": "112上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "QsmVZoV_NLg",
+   "title": "【鍾靜教授研習精華】為什麼是學習評量？",
+   "published": "2023-11-27T04:00:08Z",
+   "year": 112,
+   "order": 1,
+   "term": "112上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "NOrOzb54g6g",
+   "title": "【鍾靜教授研習精華】高年級建構反應題範例",
+   "published": "2023-11-27T04:00:06Z",
+   "year": 112,
+   "order": 1,
+   "term": "112上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "DC8K12vu8Dk",
+   "title": "【鍾靜教授研習精華】低年級建構反應題範例",
+   "published": "2023-11-27T04:00:05Z",
+   "year": 112,
+   "order": 1,
+   "term": "112上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "abHukiMS3-U",
+   "title": "【鍾靜教授研習精華】中年級建構反應題範例",
+   "published": "2023-11-27T04:00:01Z",
+   "year": 112,
+   "order": 1,
+   "term": "112上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "-K-M097In7I",
+   "title": "【鍾靜教授研習精華】素養評量的迷思與困難",
+   "published": "2023-11-27T04:00:00Z",
+   "year": 112,
+   "order": 1,
+   "term": "112上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "09Sve3vY_C0",
+   "title": "【鍾靜教授研習精華】限制反應題和擴展反應題的優劣",
+   "published": "2023-11-27T04:00:00Z",
+   "year": 112,
+   "order": 1,
+   "term": "112上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "0xzJUdRYqfE",
+   "title": "【鍾靜教授研習精華】建構反應題的設計與討論",
+   "published": "2023-11-27T04:00:00Z",
+   "year": 112,
+   "order": 1,
+   "term": "112上學期"
+  },
+  {
+   "subject": "自然",
+   "id": "OkogxEwOIA0",
+   "title": "《115翰林自然共備研習》五上第四單元－力與運動",
+   "published": "2023-11-05T23:00:14Z",
+   "year": 112,
+   "order": 1,
+   "term": "112上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "bh2Lp9QegYA",
+   "title": "【林原宏教授研習精華】認識國小「生活中大單位」的教學策略",
+   "published": "2023-11-01T02:36:23Z",
+   "year": 112,
+   "order": 1,
+   "term": "112上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "OMnza-K-RrY",
+   "title": "【林原宏教授研習精華】認識國小「生活中的大單位 」",
+   "published": "2023-11-01T02:36:20Z",
+   "year": 112,
+   "order": 1,
+   "term": "112上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "US6o162vyeE",
+   "title": "【林原宏教授研習精華】國小「重量 」的重要教學活動",
+   "published": "2023-11-01T02:36:18Z",
+   "year": 112,
+   "order": 1,
+   "term": "112上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "KgfWatkHMYg",
+   "title": "【林原宏教授研習精華】認識國小「中高年級時間 」的教學策略",
+   "published": "2023-11-01T02:36:15Z",
+   "year": 112,
+   "order": 1,
+   "term": "112上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "7RGUU5Id2kk",
+   "title": "【林原宏教授研習精華】認識國小「低年級時間 」的教學策略",
+   "published": "2023-11-01T02:36:13Z",
+   "year": 112,
+   "order": 1,
+   "term": "112上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "Q13ylBPN8ms",
+   "title": "【林原宏教授研習精華】國小「容量與液量 」的重要教學活動",
+   "published": "2023-11-01T02:36:08Z",
+   "year": 112,
+   "order": 1,
+   "term": "112上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "mqVa78GdpEc",
+   "title": "【林原宏教授研習精華】認識國小生活中的「面積大單位 」",
+   "published": "2023-11-01T02:36:03Z",
+   "year": 112,
+   "order": 1,
+   "term": "112上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "LEJnprP5ay0",
+   "title": "【林原宏教授研習精華】國小「平面與面積 」的重要教學活動",
+   "published": "2023-11-01T02:36:00Z",
+   "year": 112,
+   "order": 1,
+   "term": "112上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "eJfHRX-vdmg",
+   "title": "【林原宏教授研習精華】國小「長與長度」的重要教學活動",
+   "published": "2023-11-01T02:35:57Z",
+   "year": 112,
+   "order": 1,
+   "term": "112上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "Do--3yHPBog",
+   "title": "【林原宏教授研習精華】國小「量與實測」的迷思概念與學習困難",
+   "published": "2023-11-01T02:35:54Z",
+   "year": 112,
+   "order": 1,
+   "term": "112上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "Mp5plaAGwDQ",
+   "title": "【林原宏教授研習精華】國小「量與實測」的意涵與重點",
+   "published": "2023-11-01T02:35:49Z",
+   "year": 112,
+   "order": 1,
+   "term": "112上學期"
+  },
+  {
+   "subject": "自然",
+   "id": "ZpP3kcTT4rg",
+   "title": "《115翰林自然共備研習》五上第三單元－神奇的水溶液",
+   "published": "2023-10-31T23:00:30Z",
+   "year": 112,
+   "order": 1,
+   "term": "112上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "rAN3AJV6M7o",
+   "title": "【葉啓村教授研習精華】國小與國中課綱內容差異",
+   "published": "2023-09-19T01:38:47Z",
+   "year": 112,
+   "order": 1,
+   "term": "112上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "STljjQDqG7o",
+   "title": "【葉啓村教授研習精華】高年級與國中的幾何教學重點",
+   "published": "2023-09-18T09:59:46Z",
+   "year": 112,
+   "order": 1,
+   "term": "112上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "envoXiRzKUU",
+   "title": "【葉啓村教授研習精華】四年級易錯的圖形問題",
+   "published": "2023-09-18T09:56:24Z",
+   "year": 112,
+   "order": 1,
+   "term": "112上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "aVRyCamTJFo",
+   "title": "【葉啓村教授研習精華】幾何發展理論與國小幾何學習重點",
+   "published": "2023-09-18T09:55:35Z",
+   "year": 112,
+   "order": 1,
+   "term": "112上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "tdveEbw9kYA",
+   "title": "【葉啓村教授研習精華】翰林獨家教學秘訣 輕鬆解決倍因數問題",
+   "published": "2023-09-18T09:54:19Z",
+   "year": 112,
+   "order": 1,
+   "term": "112上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "MomqASIxU50",
+   "title": "【葉啓村教授研習精華】認識物件辨識的理論",
+   "published": "2023-09-18T09:53:26Z",
+   "year": 112,
+   "order": 1,
+   "term": "112上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "HavvHkP7218",
+   "title": "【葉啓村教授研習精華】高年級找最大公因數的方法",
+   "published": "2023-09-18T09:50:46Z",
+   "year": 112,
+   "order": 1,
+   "term": "112上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "qSNihF1WRXM",
+   "title": "【葉啓村教授研習精華】翰林版因數的教材架構",
+   "published": "2023-09-18T09:50:18Z",
+   "year": 112,
+   "order": 1,
+   "term": "112上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "YyujHl-xuTI",
+   "title": "【葉啓村教授研習精華】利用倍、因數關係解題",
+   "published": "2023-09-18T09:49:52Z",
+   "year": 112,
+   "order": 1,
+   "term": "112上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "jy9lGFPAJOg",
+   "title": "【葉啓村教授研習精華】先教倍數還是先教因數比較好？",
+   "published": "2023-09-18T09:48:08Z",
+   "year": 112,
+   "order": 1,
+   "term": "112上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "bfbGZmdjc3I",
+   "title": "【葉啓村教授研習精華】倍數與因數的教材處理方式",
+   "published": "2023-09-18T09:47:32Z",
+   "year": 112,
+   "order": 1,
+   "term": "112上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "gFxS6os4Ih4",
+   "title": "【葉啓村教授研習精華】倍數與因數的教學定義",
+   "published": "2023-09-18T09:46:16Z",
+   "year": 112,
+   "order": 1,
+   "term": "112上學期"
+  },
+  {
+   "subject": "社會",
+   "id": "nREy55qDG2Y",
+   "title": "【翰林社會x新綱五社】Part3 新五社◎新設計 —主講人：林江臺主任",
+   "published": "2023-08-28T09:31:11Z",
+   "year": 112,
+   "order": 0,
+   "term": "112暑假"
+  },
+  {
+   "subject": "社會",
+   "id": "UhfO8PUUX8Q",
+   "title": "【翰林社會x新綱五社】Part2 核心素養教學與探究學習 —主講人：林江臺主任",
+   "published": "2023-08-28T09:12:44Z",
+   "year": 112,
+   "order": 0,
+   "term": "112暑假"
+  },
+  {
+   "subject": "社會",
+   "id": "n3QFcvSAN1k",
+   "title": "【翰林社會x新綱五社】Part1課程編排與特色 —主講人：林江臺主任",
+   "published": "2023-08-28T09:09:02Z",
+   "year": 112,
+   "order": 0,
+   "term": "112暑假"
+  },
+  {
+   "subject": "自然",
+   "id": "ClQGgtdv2JI",
+   "title": "《115翰林自然共備研習》五上第二單元 - 千變萬化的植物",
+   "published": "2023-08-20T22:45:00Z",
+   "year": 112,
+   "order": 0,
+   "term": "112暑假"
+  },
+  {
+   "subject": "自然",
+   "id": "6uXrb2V34Pw",
+   "title": "《115翰林自然共備研習》五上第一單元 - 太陽的祕密",
+   "published": "2023-08-20T22:45:00Z",
+   "year": 112,
+   "order": 0,
+   "term": "112暑假"
+  },
+  {
+   "subject": "自然",
+   "id": "6a6v-bQuPLs",
+   "title": "2023翰林自然暑期研習影片：自然領域教學連結SDGs議題探究",
+   "published": "2023-08-20T22:45:00Z",
+   "year": 112,
+   "order": 0,
+   "term": "112暑假"
+  },
+  {
+   "subject": "數學",
+   "id": "ZMlTWXfG0bY",
+   "title": "【鍾靜教授繪本研習精華篇】數學繪本與數學素養關係",
+   "published": "2023-05-10T09:25:45Z",
+   "year": 111,
+   "order": 3,
+   "term": "111下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "Q5ZZUFIJUCs",
+   "title": "【鍾靜教授繪本研習精華篇】數學繪本增強數學力與閱讀力",
+   "published": "2023-05-10T09:16:37Z",
+   "year": 111,
+   "order": 3,
+   "term": "111下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "6iWEuuqfDK0",
+   "title": "【鍾靜教授繪本研習精華篇】數學繪本對兒童發展的幫助",
+   "published": "2023-05-10T09:04:31Z",
+   "year": 111,
+   "order": 3,
+   "term": "111下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "-XZJzPpESkE",
+   "title": "【鍾靜教授素養評量研習精華】-CH6-建構反應題實際案例分享",
+   "published": "2023-05-03T01:15:59Z",
+   "year": 111,
+   "order": 3,
+   "term": "111下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "DygKjFchjiE",
+   "title": "【鍾靜教授素養評量研習精華】-CH2-素養評量的兩大重要成份",
+   "published": "2023-05-03T01:15:52Z",
+   "year": 111,
+   "order": 3,
+   "term": "111下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "HwwZFriyq5I",
+   "title": "【鍾靜教授素養評量研習精華】-CH5-什麼是建構反應題",
+   "published": "2023-05-03T01:15:48Z",
+   "year": 111,
+   "order": 3,
+   "term": "111下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "NY1g4sXNkDQ",
+   "title": "【鍾靜教授素養評量研習精華】-CH4-課室評量意涵的轉變",
+   "published": "2023-05-03T01:15:44Z",
+   "year": 111,
+   "order": 3,
+   "term": "111下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "pSJn0yb2osg",
+   "title": "【鍾靜教授素養評量研習精華】-CH3-為什麼需要學習評量",
+   "published": "2023-05-03T01:15:40Z",
+   "year": 111,
+   "order": 3,
+   "term": "111下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "rKP0--PgrfQ",
+   "title": "【鍾靜教授素養評量研習精華】-CH7-翰林素養評量題分享",
+   "published": "2023-05-03T01:15:37Z",
+   "year": 111,
+   "order": 3,
+   "term": "111下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "rhiLJoA3-4g",
+   "title": "【鍾靜教授素養評量研習精華】-CH1-生活情境就是素養評量嗎",
+   "published": "2023-05-03T01:15:33Z",
+   "year": 111,
+   "order": 3,
+   "term": "111下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "B0x9z0SrkjE",
+   "title": "[翰林]謝堅教授研習精華-倍因數教學",
+   "published": "2023-03-14T02:48:50Z",
+   "year": 111,
+   "order": 3,
+   "term": "111下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "5lJnpj3NcDY",
+   "title": "[翰林]謝堅教授研習精華-高年級未知數",
+   "published": "2023-03-14T02:47:57Z",
+   "year": 111,
+   "order": 3,
+   "term": "111下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "ZY7o3tPz-aw",
+   "title": "[翰林]謝堅教授研習精華-兩步驟問題迷思與解法",
+   "published": "2023-03-14T02:43:40Z",
+   "year": 111,
+   "order": 3,
+   "term": "111下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "5cKlEkSJ-do",
+   "title": "[翰林]謝堅教授研習精華-四則運算次序教學(四年級篇)",
+   "published": "2023-03-14T02:42:33Z",
+   "year": 111,
+   "order": 3,
+   "term": "111下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "PdbYHWmljv4",
+   "title": "[翰林]謝堅教授研習精華-高年級併式的重要",
+   "published": "2023-03-14T02:42:19Z",
+   "year": 111,
+   "order": 3,
+   "term": "111下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "SMJjAUgNQp4",
+   "title": "[翰林]謝堅教授研習精華-四則運算次序教學(五年級篇)",
+   "published": "2023-03-14T02:39:27Z",
+   "year": 111,
+   "order": 3,
+   "term": "111下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "GI3VFau4G84",
+   "title": "[翰林]謝堅教授研習精華-為什麼先乘除後加減",
+   "published": "2023-03-14T02:35:34Z",
+   "year": 111,
+   "order": 3,
+   "term": "111下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "ScZDdy3tjsE",
+   "title": "[翰林]謝堅教授研習精華-比較型問題怎麼教",
+   "published": "2023-03-14T02:32:22Z",
+   "year": 111,
+   "order": 3,
+   "term": "111下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "PUrKo4kM0F8",
+   "title": "[翰林]謝堅教授研習精華-學生看不懂題目怎麼辦",
+   "published": "2023-03-14T02:30:53Z",
+   "year": 111,
+   "order": 3,
+   "term": "111下學期"
+  },
+  {
+   "subject": "綜合",
+   "id": "IWvq_TKPcbA",
+   "title": "【翰林綜合活動研習】雙贏溝通：如何舉辦一場成功的班親會",
+   "published": "2023-03-01T03:04:59Z",
+   "year": 111,
+   "order": 3,
+   "term": "111下學期"
+  },
+  {
+   "subject": "綜合",
+   "id": "dquB0Bfh0SM",
+   "title": "【翰林綜合活動研習】收服情緒怪獸—班級中的情緒管理與心靈健康",
+   "published": "2023-02-23T10:09:47Z",
+   "year": 111,
+   "order": 3,
+   "term": "111下學期"
+  },
+  {
+   "subject": "社會",
+   "id": "Y6RUM95kT4k",
+   "title": "【翰林國小寒假新綱線上研習】Part2虛與實的交會-生生用平板之社會領域教學（講者：王郁雅老師）",
+   "published": "2023-02-14T05:49:42Z",
+   "year": 111,
+   "order": 3,
+   "term": "111下學期"
+  },
+  {
+   "subject": "社會",
+   "id": "KDjB7PaurGs",
+   "title": "【翰林國小寒假新綱線上研習】Part1虛與實的交會-生生用平板之社會領域教學（講者：王郁雅老師）",
+   "published": "2023-02-14T05:48:14Z",
+   "year": 111,
+   "order": 3,
+   "term": "111下學期"
+  },
+  {
+   "subject": "社會",
+   "id": "iGFHmNv8VxA",
+   "title": "【翰林國小寒假新綱線上研習】Part2 四下社會策略教學與應用（講者：張茵茵老師）",
+   "published": "2023-02-14T02:31:15Z",
+   "year": 111,
+   "order": 3,
+   "term": "111下學期"
+  },
+  {
+   "subject": "社會",
+   "id": "mEDSNZ3C62k",
+   "title": "【翰林國小寒假新綱線上研習】Part1 四下社會策略教學與應用（講者：張茵茵老師）",
+   "published": "2023-02-13T10:32:18Z",
+   "year": 111,
+   "order": 3,
+   "term": "111下學期"
+  },
+  {
+   "subject": "綜合",
+   "id": "-4_8tEAPW-4",
+   "title": "【翰林綜合活動研習】班級衝突有救嗎？聊聊衝突的意義與化解之道！",
+   "published": "2023-02-07T06:48:07Z",
+   "year": 111,
+   "order": 2,
+   "term": "111寒假"
+  },
+  {
+   "subject": "數學",
+   "id": "L-KoRaa1UxE",
+   "title": "【葉啓村教授研習精華篇】數線上的位置與距離",
+   "published": "2022-12-31T03:55:42Z",
+   "year": 111,
+   "order": 1,
+   "term": "111上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "V6eEM2zo9YQ",
+   "title": "【葉啓村教授研習精華篇】時間加減問題迷思",
+   "published": "2022-12-31T03:54:18Z",
+   "year": 111,
+   "order": 1,
+   "term": "111上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "xhMOgziomnE",
+   "title": "【葉啓村教授研習精華篇】低年級的序數與基數關聯",
+   "published": "2022-12-31T03:52:33Z",
+   "year": 111,
+   "order": 1,
+   "term": "111上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "yIgPixcycrQ",
+   "title": "【葉啓村教授研習精華篇】中年級數線常見的迷思問題",
+   "published": "2022-12-31T03:50:11Z",
+   "year": 111,
+   "order": 1,
+   "term": "111上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "minjg3pqKi8",
+   "title": "【葉啓村教授研習精華篇】中年級時間與時刻關聯",
+   "published": "2022-12-31T03:47:31Z",
+   "year": 111,
+   "order": 1,
+   "term": "111上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "lhvI_woPQZQ",
+   "title": "【游自達教授研習精華篇】關鍵提問與引導",
+   "published": "2022-12-11T03:42:57Z",
+   "year": 111,
+   "order": 1,
+   "term": "111上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "BwyhYRF9AUc",
+   "title": "【游自達教授研習精華篇】學生學習分數的發展",
+   "published": "2022-12-11T03:37:30Z",
+   "year": 111,
+   "order": 1,
+   "term": "111上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "n5p_LKoBUIU",
+   "title": "【游自達教授研習精華篇】學生易犯的分數錯誤",
+   "published": "2022-12-11T03:31:12Z",
+   "year": 111,
+   "order": 1,
+   "term": "111上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "VjfNBopfs8A",
+   "title": "【游自達教授研習精華篇】圓形與矩形的選擇",
+   "published": "2022-12-11T03:28:33Z",
+   "year": 111,
+   "order": 1,
+   "term": "111上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "84Wf18RvVns",
+   "title": "【游自達教授研習精華篇】思考分數教學的引入",
+   "published": "2022-12-11T03:24:32Z",
+   "year": 111,
+   "order": 1,
+   "term": "111上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "0rk0kq6w-EU",
+   "title": "【游自達教授研習精華篇】分數的表徵與敘述",
+   "published": "2022-12-11T03:21:46Z",
+   "year": 111,
+   "order": 1,
+   "term": "111上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "FYtlbhnNQHU",
+   "title": "【游自達教授研習精華篇】分數的多重意義",
+   "published": "2022-12-11T03:17:02Z",
+   "year": 111,
+   "order": 1,
+   "term": "111上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "jUeefZOMEZA",
+   "title": "【謝堅教授研習精華篇】 三角形與三角形區域差異",
+   "published": "2022-11-17T02:51:49Z",
+   "year": 111,
+   "order": 1,
+   "term": "111上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "hK9QG1gikIk",
+   "title": "【謝堅教授研習精華篇】 低中高年級判斷圖形的方法差異",
+   "published": "2022-11-17T02:51:45Z",
+   "year": 111,
+   "order": 1,
+   "term": "111上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "_69bV1iFDLE",
+   "title": "【謝堅教授研習精華篇】 幾何教學各時期總覽",
+   "published": "2022-11-17T02:48:29Z",
+   "year": 111,
+   "order": 1,
+   "term": "111上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "22rGqjYA2q4",
+   "title": "【謝堅教授研習精華篇】 幾何教學從特例到集合",
+   "published": "2022-11-17T02:45:44Z",
+   "year": 111,
+   "order": 1,
+   "term": "111上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "2HzRWdC969U",
+   "title": "【謝堅教授研習精華篇】 題目解釋幾何中特例與集合",
+   "published": "2022-11-17T02:44:50Z",
+   "year": 111,
+   "order": 1,
+   "term": "111上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "BjnITEKHoDk",
+   "title": "【謝堅教授研習精華篇】 圖形的定義(辨識)與定理(性質)",
+   "published": "2022-11-17T02:44:01Z",
+   "year": 111,
+   "order": 1,
+   "term": "111上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "DYBvtpJMW_U",
+   "title": "【謝堅教授研習精華篇】 半徑直徑的教學",
+   "published": "2022-11-17T02:40:39Z",
+   "year": 111,
+   "order": 1,
+   "term": "111上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "m2xZYFyjfqU",
+   "title": "【林原宏教授研習精華篇】量的複名數計算教學(老師提問)",
+   "published": "2022-11-01T01:40:46Z",
+   "year": 111,
+   "order": 1,
+   "term": "111上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "Njf2mWNi1Mo",
+   "title": "【林原宏教授研習精華篇】量的實測教學活動",
+   "published": "2022-11-01T01:40:43Z",
+   "year": 111,
+   "order": 1,
+   "term": "111上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "cHwUIEOgDnA",
+   "title": "【林原宏教授研習精華篇】量的常見迷思與困難",
+   "published": "2022-11-01T01:40:39Z",
+   "year": 111,
+   "order": 1,
+   "term": "111上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "yogINBYd18c",
+   "title": "【林原宏教授研習精華篇】量的分類與體驗",
+   "published": "2022-11-01T01:40:34Z",
+   "year": 111,
+   "order": 1,
+   "term": "111上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "JkOVluIM2J8",
+   "title": "【林原宏教授研習精華篇】量的實測為什麼這麼重要",
+   "published": "2022-11-01T01:40:30Z",
+   "year": 111,
+   "order": 1,
+   "term": "111上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "fRDd1Zv7AHQ",
+   "title": "【林原宏教授研習精華篇】量的表徵重要性(含時間的表徵)",
+   "published": "2022-11-01T01:40:24Z",
+   "year": 111,
+   "order": 1,
+   "term": "111上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "815Y0-H0Seg",
+   "title": "【鍾靜教授繪本研習精華篇】不同年級的學生該怎麼讀數學繪本",
+   "published": "2022-09-28T06:08:18Z",
+   "year": 111,
+   "order": 1,
+   "term": "111上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "daif3eB7n1w",
+   "title": "【鍾靜教授繪本研習精華篇】翰林高年級數學繪本使用介紹",
+   "published": "2022-09-28T06:08:14Z",
+   "year": 111,
+   "order": 1,
+   "term": "111上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "VcpljPBPlW4",
+   "title": "【鍾靜教授繪本研習精華篇】翰林中年級數學繪本使用介紹",
+   "published": "2022-09-28T06:08:11Z",
+   "year": 111,
+   "order": 1,
+   "term": "111上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "jzDw2Kjin38",
+   "title": "【鍾靜教授繪本研習精華篇】翰林低年級數學繪本使用介紹",
+   "published": "2022-09-28T06:08:08Z",
+   "year": 111,
+   "order": 1,
+   "term": "111上學期"
+  },
+  {
+   "subject": "數學",
+   "id": "Lb13DkEGz7w",
+   "title": "【鍾靜教授繪本研習精華篇】數學繪本的教學功能與使用建議",
+   "published": "2022-09-28T06:08:03Z",
+   "year": 111,
+   "order": 1,
+   "term": "111上學期"
+  },
+  {
+   "subject": "綜合",
+   "id": "m-nxdAmC1Mw",
+   "title": "【翰林綜合活動研習】後疫情時代的班級經營",
+   "published": "2022-09-22T08:31:27Z",
+   "year": 111,
+   "order": 1,
+   "term": "111上學期"
+  },
+  {
+   "subject": "社會",
+   "id": "M_dxNnjp1j8",
+   "title": "【翰林社會線上共備】Part2 如何引導學生閱讀及理解課文內容—以翰林四上社會為例 （講者：張茵茵老師）",
+   "published": "2022-08-25T06:05:54Z",
+   "year": 111,
+   "order": 0,
+   "term": "111暑假"
+  },
+  {
+   "subject": "社會",
+   "id": "GuDnJG6QPqM",
+   "title": "【翰林社會線上共備】Part1 社會領域策略教學的介紹與應用（講者：張茵茵老師）",
+   "published": "2022-08-25T06:05:48Z",
+   "year": 111,
+   "order": 0,
+   "term": "111暑假"
+  },
+  {
+   "subject": "社會",
+   "id": "fgcTedBfqR0",
+   "title": "【翰林社會線上共備】小學生的理財課part1（講者：張巧燕老師）",
+   "published": "2022-08-25T05:20:32Z",
+   "year": 111,
+   "order": 0,
+   "term": "111暑假"
+  },
+  {
+   "subject": "社會",
+   "id": "JgWy7gAOLiQ",
+   "title": "【翰林社會線上共備】小學生的理財課part2（講者：張巧燕老師）",
+   "published": "2022-08-25T02:37:17Z",
+   "year": 111,
+   "order": 0,
+   "term": "111暑假"
+  },
+  {
+   "subject": "社會",
+   "id": "WINDJLCdnJk",
+   "title": "【翰林社會線上共備】夢迴228 （講者：徐筱茜老師）",
+   "published": "2022-08-25T02:36:49Z",
+   "year": 111,
+   "order": 0,
+   "term": "111暑假"
+  },
+  {
+   "subject": "綜合",
+   "id": "wftkhf011yc",
+   "title": "【翰林國小綜合活動】備課示範－3上主題一：加入幸福新班",
+   "published": "2022-04-29T01:00:12Z",
+   "year": 110,
+   "order": 3,
+   "term": "110下學期"
+  },
+  {
+   "subject": "自然",
+   "id": "Uoebd9WUm70",
+   "title": "【翰林自然線上研習】用繪本學自然",
+   "published": "2022-04-28T23:30:08Z",
+   "year": 110,
+   "order": 3,
+   "term": "110下學期"
+  },
+  {
+   "subject": "綜合",
+   "id": "juL4wVUrtaI",
+   "title": "【翰林國小綜合活動】班級經營好綜要",
+   "published": "2022-04-22T08:23:41Z",
+   "year": 110,
+   "order": 3,
+   "term": "110下學期"
+  },
+  {
+   "subject": "數學",
+   "id": "-0ePFG4ul74",
+   "title": "【翰林數學線上研習】中年級學生易錯觀念怎麼教（講者：謝堅 教授） 0316",
+   "published": "2022-03-25T01:14:32Z",
+   "year": 110,
+   "order": 3,
+   "term": "110下學期"
+  },
+  {
+   "subject": "社會",
+   "id": "GnmxW50WLaQ",
+   "title": "【翰林社會線上備課】國小社會的探究教學策略part2（講者：張崴耑老師）",
+   "published": "2022-02-11T09:16:06Z",
+   "year": 110,
+   "order": 3,
+   "term": "110下學期"
+  },
+  {
+   "subject": "社會",
+   "id": "x41uep_hOEY",
+   "title": "【翰林社會線上備課】國小社會的探究教學策略part1（講者：張崴耑老師）",
+   "published": "2022-02-11T09:13:50Z",
+   "year": 110,
+   "order": 3,
+   "term": "110下學期"
+  }
+ ]
+}
