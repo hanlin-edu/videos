@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>研習影片</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <h1>研習影片</h1>
+  <input id="q" type="search" placeholder="搜尋影片標題" aria-label="搜尋影片標題">
+</header>
+<nav id="subjects" class="subjects" aria-label="科目"></nav>
+<nav id="terms" class="terms" aria-label="學期"></nav>
+<main id="list"></main>
+<footer id="foot"></footer>
+
+<dialog id="player">
+  <div class="player-box">
+    <div class="player-head">
+      <h2 id="ptitle"></h2>
+      <button id="close" aria-label="關閉">✕</button>
+    </div>
+    <div class="frame"><iframe id="frame" title="影片" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+  </div>
+</dialog>
+<script src="app.js"></script>
+</body>
+</html>

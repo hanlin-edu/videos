@@ -1,0 +1,20 @@
+{
+  "playlists": [
+    {"subject": "國語", "id": "PLItzmCeeGnzRjR0thSImfoEKbJlPzqcWz"},
+    {"subject": "數學", "id": "PLd5wc_mLyHlA"},
+    {"subject": "自然", "id": "PL3jLUlWGtgG2cEXJwOORQyU50MzV3DVie"},
+    {"subject": "社會", "id": "PLItzmCeeGnzRfDGyFcutr08OXbzS1HtNR"},
+    {"subject": "綜合", "id": "PLItzmCeeGnzSfaA05gXDT8Krt5665DWjs"},
+    {"subject": "健體", "id": "PLItzmCeeGnzS25y8zbdMuziy7XN0ithJl"}
+  ],
+  "first_year": 110,
+  "_winter_note": "每學年寒假：[第一天放假, 下學期開學日]。新學年度公布後加一行即可；沒寫的年份會用 1/21 放假、2/11 開學。",
+  "winter": {
+    "110": ["2022-01-21", "2022-02-11"],
+    "111": ["2023-01-18", "2023-02-13"],
+    "112": ["2024-01-20", "2024-02-16"],
+    "113": ["2025-01-21", "2025-02-11"],
+    "114": ["2026-01-24", "2026-02-23"],
+    "115": ["2027-01-21", "2027-02-11"]
+  }
+}
