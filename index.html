@@ -6,8 +6,8 @@
 <title>研習影片</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Iansui&family=Chiron+GoRound+TC:wght@400;600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261203">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@700;900&family=Chiron+GoRound+TC:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=20261203b">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -16,6 +16,8 @@
 
 <header class="hero">
   <div class="sun s1"></div><div class="sun s2"></div>
+  <img class="ch lulu" src="img/lulu.webp" alt="" width="323" height="360">
+  <img class="ch jiajia" src="img/jiajia.webp" alt="" width="381" height="360">
   <p class="pill">線上研習</p>
   <h1>研習影片</h1>
   <p class="sub">六大領域・隨時回看</p>
@@ -23,15 +25,26 @@
     <path filter="url(#crayon)" fill="#b9dc7a" d="M-30 70 C150 20 300 30 420 60 C560 95 700 25 860 40 C1000 55 1100 30 1230 45 V150 H-30Z"/>
     <path filter="url(#crayon)" fill="#7fc25a" d="M-30 95 C180 60 330 80 500 90 C680 100 820 65 1000 75 C1100 80 1160 85 1230 80 V150 H-30Z"/>
   </svg>
+  <img class="ch hanhan" src="img/hanhan.webp" alt="" width="269" height="360">
 </header>
 
 <div class="bar">
   <nav id="subjects" class="subjects" aria-label="科目"></nav>
   <input id="q" type="search" placeholder="🔍 搜尋影片標題" aria-label="搜尋影片標題">
 </div>
-<nav id="terms" class="terms" aria-label="學期"></nav>
+<div class="termbar">
+  <nav id="terms" class="terms" aria-label="學期"></nav>
+  <div class="more">
+    <button id="moreBtn" class="more-btn" aria-expanded="false" aria-controls="morePanel"><span class="burger" aria-hidden="true"></span><span id="moreLabel">更早學期</span></button>
+    <div id="morePanel" class="more-panel" hidden></div>
+  </div>
+</div>
 <main id="list"></main>
-<footer id="foot"></footer>
+<footer>
+  <img class="ch xiaohua" src="img/xiaohua.webp" alt="" width="299" height="360" loading="lazy">
+  <p id="foot"></p>
+  <img class="ch pipi" src="img/pipi.webp" alt="" width="290" height="360" loading="lazy">
+</footer>
 
 <dialog id="player">
   <div class="player-box">
@@ -42,6 +55,6 @@
     <div class="frame"><iframe id="frame" title="影片" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
   </div>
 </dialog>
-<script src="app.js?v=20261203"></script>
+<script src="app.js?v=20261203b"></script>
 </body>
 </html>

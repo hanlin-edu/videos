@@ -12,19 +12,27 @@
   const fromHash = decodeURIComponent(location.hash.slice(1));
   if (subjects.includes(fromHash)) state.subject = fromHash;
 
+  // 依學年、階段由新到舊排列
   function termsFor(list) {
     const seen = new Map();
-    for (const v of list) seen.set(v.term, v.year * 10 + v.order);
-    return [...seen.entries()].sort((a, b) => b[1] - a[1]).map((x) => x[0]);
+    for (const v of list) seen.set(v.term, { year: v.year, key: v.year * 10 + v.order });
+    return [...seen.entries()].sort((a, b) => b[1].key - a[1].key).map(([t, o]) => ({ term: t, year: o.year }));
   }
 
-  function button(label, pressed, onClick) {
+  function button(label, pressed, onClick, cls) {
     const b = document.createElement("button");
     b.textContent = label;
     b.setAttribute("aria-pressed", pressed);
+    if (cls) b.className = cls;
     b.onclick = onClick;
     return b;
   }
+
+  function closeMore() {
+    $("morePanel").hidden = true;
+    $("moreBtn").setAttribute("aria-expanded", "false");
+  }
+  function pick(t) { state.term = t; closeMore(); render(); }
 
   function render() {
     $("subjects").replaceChildren(...subjects.map((s) =>
@@ -33,19 +41,43 @@
     const q = state.q.trim().toLowerCase();
     const bySubject = data.videos.filter((v) => v.subject === state.subject && (!q || v.title.toLowerCase().includes(q)));
     const terms = termsFor(bySubject);
-    if (state.term !== "全部" && !terms.includes(state.term)) state.term = "全部";
-    $("terms").replaceChildren(...["全部", ...terms].map((t) =>
-      button(t, t === state.term, () => { state.term = t; render(); })));
+    const names = terms.map((t) => t.term);
+    if (state.term !== "全部" && !names.includes(state.term)) state.term = "全部";
 
-    const shown = state.term === "全部" ? terms : [state.term];
+    // 最近一個學年的學期直接顯示，其餘收進「更早學期」選單
+    const latestYear = terms.length ? terms[0].year : null;
+    const recent = terms.filter((t) => t.year === latestYear).map((t) => t.term);
+    const older = terms.filter((t) => t.year !== latestYear);
+    $("terms").replaceChildren(...["全部", ...recent].map((t) => button(t, t === state.term, () => pick(t))));
+
+    const more = $("moreBtn").parentElement;
+    more.hidden = !older.length;
+    const olderActive = older.some((t) => t.term === state.term);
+    $("moreBtn").classList.toggle("on", olderActive);
+    $("moreLabel").textContent = olderActive ? state.term : "更早學期";
+    const byYear = new Map();
+    for (const t of older) (byYear.get(t.year) || byYear.set(t.year, []).get(t.year)).push(t.term);
+    $("morePanel").replaceChildren(...[...byYear.entries()].map(([y, list]) => {
+      const row = document.createElement("div");
+      row.className = "more-row";
+      const lab = document.createElement("span");
+      lab.textContent = y + "學年";
+      row.append(lab, ...list.map((t) => button(t.replace(String(y), ""), t === state.term, () => pick(t))));
+      return row;
+    }));
+
+    const shown = state.term === "全部" ? names : [state.term];
     if (!shown.length) {
-      $("list").innerHTML = '<p class="empty">目前沒有影片</p>';
+      $("list").innerHTML = '<p class="empty"><img src="img/pipi.webp" alt="" width="120">目前沒有影片</p>';
       return;
     }
-    $("list").replaceChildren(...shown.map((t) => {
+    $("list").replaceChildren(...shown.map((t, i) => {
       const vids = bySubject.filter((v) => v.term === t);
-      const sec = document.createElement("section");
-      sec.innerHTML = `<h2>${t}<small>${vids.length} 部</small></h2>`;
+      const sec = document.createElement("details");
+      sec.className = "term";
+      sec.open = i === 0 || shown.length === 1 || !!q;
+      const sum = document.createElement("summary");
+      sum.innerHTML = `<span class="dot"></span><span class="name">${t}</span><small>${vids.length} 部</small><span class="line"></span><span class="arrow" aria-hidden="true"></span>`;
       const grid = document.createElement("div");
       grid.className = "grid";
       for (const v of vids) {
@@ -56,10 +88,19 @@
         c.onclick = () => play(v);
         grid.append(c);
       }
-      sec.append(grid);
+      sec.append(sum, grid);
       return sec;
     }));
   }
+
+  $("moreBtn").onclick = (e) => {
+    e.stopPropagation();
+    const open = $("morePanel").hidden;
+    $("morePanel").hidden = !open;
+    $("moreBtn").setAttribute("aria-expanded", String(open));
+  };
+  document.addEventListener("click", (e) => { if (!e.target.closest(".more")) closeMore(); });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeMore(); });
 
   function play(v) {
     $("ptitle").textContent = v.title;
