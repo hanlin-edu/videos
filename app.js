@@ -49,10 +49,13 @@
     if (state.term !== "全部" && !names.includes(state.term)) state.term = "全部";
 
     // 最近一個學年的學期直接顯示，其餘收進「更早學期」選單
-    const latestYear = terms.length ? terms[0].year : null;
-    const recent = terms.filter((t) => t.year === latestYear).map((t) => t.term);
-    const older = terms.filter((t) => t.year !== latestYear);
-    $("terms").replaceChildren(...["全部", ...recent].map((t) => button(t, t === state.term, () => pick(t))));
+    // 最新兩個學年直接顯示，更早的學年收進「更早學期」選單
+    const years = [...new Set(terms.map((t) => t.year))];
+    const recentYears = new Set(years.slice(0, 2));
+    const recent = terms.filter((t) => recentYears.has(t.year)).map((t) => t.term);
+    const older = terms.filter((t) => !recentYears.has(t.year));
+    $("terms").replaceChildren(...["全部", ...recent].map((t) =>
+      button(t === "全部" ? (q ? "全部結果" : "近兩學年") : t, t === state.term, () => pick(t))));
 
     const more = $("moreBtn").parentElement;
     more.hidden = !older.length;
@@ -70,7 +73,7 @@
       return row;
     }));
 
-    const shown = state.term === "全部" ? names : [state.term];
+    const shown = state.term === "全部" ? (q ? names : recent) : [state.term];
     if (!shown.length) {
       $("list").innerHTML = '<p class="empty">目前沒有影片</p>';
       return;
