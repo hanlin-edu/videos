@@ -42,9 +42,9 @@ if _st:
     pls = [p for p in (_st.get("playlists") or []) if isinstance(p, dict) and p.get("subject") and p.get("id")]
     if pls:
         CFG["playlists"] = [{"subject": p["subject"], "id": p["id"]} for p in pls]
-    w = _st.get("winter")
-    if isinstance(w, dict) and w:
-        CFG["winter"] = {str(k): v for k, v in w.items() if isinstance(v, list) and len(v) == 2}
+    t = _st.get("terms")
+    if isinstance(t, dict) and t:
+        CFG["terms"] = {str(k): v for k, v in t.items() if isinstance(v, dict)}
     print("已套用後台設定")
 OUT = os.path.join(ROOT, "data", "videos.json")
 KEY = os.environ.get("YT_API_KEY", "").strip()
@@ -56,18 +56,31 @@ def get(url):
         return r.read()
 
 
+def _range(year, kind):
+    """取得某學年暑假或寒假的 (第一天, 最後一天)；沒設定就用預設值。"""
+    t = CFG.get("terms", {}).get(str(year), {}).get(kind)
+    try:
+        return date.fromisoformat(t[0]), date.fromisoformat(t[1])
+    except Exception:
+        g = year + 1911
+        return (date(g, 7, 1), date(g, 8, 31)) if kind == "summer" else (date(g + 1, 1, 21), date(g + 1, 2, 10))
+
+
 def term_of(dt):
     """回傳 (學年, 階段序, 標籤)。階段序：0 暑假、1 上學期、2 寒假、3 下學期。"""
     d = dt.astimezone(TW).date()
     year = d.year - 1911 if d.month >= 7 else d.year - 1912
-    if d.month in (7, 8):
+    if d < _range(year, "summer")[0]:
+        year -= 1
+    elif d >= _range(year + 1, "summer")[0]:
+        year += 1
+    s1 = _range(year, "summer")[1]
+    w0, w1 = _range(year, "winter")
+    if d <= s1:
         return year, 0, f"{year}暑假"
-    w = CFG["winter"].get(str(year))
-    y2 = year + 1912
-    start, back = (date.fromisoformat(w[0]), date.fromisoformat(w[1])) if w else (date(y2, 1, 21), date(y2, 2, 11))
-    if d < start:
+    if d < w0:
         return year, 1, f"{year}上學期"
-    if d < back:
+    if d <= w1:
         return year, 2, f"{year}寒假"
     return year, 3, f"{year}下學期"
 
