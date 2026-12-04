@@ -19,11 +19,12 @@ body{margin:0;color:var(--ink);font-family:var(--body);line-height:1.55;
 h1{position:relative;margin:6px 0 0;font-family:var(--title);font-weight:900;font-size:clamp(46px,9vw,78px);letter-spacing:.14em;color:var(--ink);text-shadow:2px 3px 0 #f6dfa4}
 .sub{position:relative;margin:4px 0 0;font-family:var(--title);font-weight:700;color:var(--orange-deep);font-size:20px;letter-spacing:.2em}
 .hero::before{content:"· ˚ ✦ · ˚ · ✦ ˚ ·";position:absolute;left:50%;top:22px;transform:translateX(-50%);color:#e9c25a;letter-spacing:.6em;font-size:14px;white-space:nowrap}
-.hills{display:block;width:106%;height:90px;margin:18px 0 -4px -3%;overflow:visible}
+.scene{display:block;width:100%;height:230px;margin:-40px 0 -4px;overflow:visible}
 .hero{margin-bottom:0}.bar{position:relative;z-index:1;margin-top:-1px}
 
 /* 科目與搜尋 */
-.bar{background:#7fc25a;padding:6px 16px 18px}
+.bar{background-color:#7fc25a;padding:6px 16px 22px;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='c'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9 .18' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 .9 0 0 0 -1.2 .6'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23c)'/%3E%3C/svg%3E")}
 .bar>*{max-width:1200px;margin-left:auto;margin-right:auto}
 .subjects{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
 .subjects button{font-family:var(--title);font-weight:700;font-size:19px;padding:8px 22px 6px;border:0;cursor:pointer;color:var(--ink);
@@ -94,7 +95,7 @@ footer .ch{height:120px;width:auto}
 .hero .ch{position:absolute;z-index:1}
 .lulu{height:190px;width:auto;left:max(16px,calc(50% - 520px));top:70px;animation:bob 3.2s ease-in-out infinite}
 .jiajia{height:170px;width:auto;right:max(16px,calc(50% - 540px));top:60px;animation:bob 2.6s ease-in-out infinite .4s}
-.hanhan{height:110px;width:auto;left:62%;bottom:46px;animation:walk 1.2s ease-in-out infinite}
+.hanhan{height:110px;width:auto;left:60%;bottom:58px;animation:walk 1.2s ease-in-out infinite}
 .empty img{display:block;margin:0 auto 8px}
 @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
 @keyframes walk{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg) translateY(-3px)}}
@@ -111,14 +112,16 @@ dialog::backdrop{background:rgba(70,55,30,.6)}
 .frame iframe{width:100%;height:100%;border:0;display:block}
 
 @media (max-width:520px){
-  .hero{padding-top:36px}.hills{height:60px}
+  .hero{padding-top:36px}.scene{height:150px;margin-top:-20px}
   .subjects{gap:8px}.subjects button{font-size:18px;padding:7px 14px 5px}
   .grid{grid-template-columns:repeat(2,1fr);gap:12px}
   .card span{font-size:14px;margin:8px 10px 10px}
     .lulu{height:80px;left:4px;top:auto;bottom:122px}
   .jiajia{height:72px;right:2px;top:auto;bottom:126px}
-  .hanhan{height:56px;bottom:8px;left:auto;right:10%}
+  .hanhan{height:56px;bottom:30px;left:auto;right:12%}
   summary .name{font-size:21px}
   .more-panel{right:auto;left:50%;transform:translateX(-50%);min-width:280px;max-width:calc(100vw - 32px)}
   footer .ch{height:80px}footer{gap:10px}
 }
+.bar{padding-bottom:30px}
+.bar::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:16px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 16' preserveAspectRatio='none'%3E%3Cpath fill='%23fffaf0' d='M0 10 Q10 4 20 9 T40 8 T60 10 T80 7 T100 10 T120 8 V16 H0Z'/%3E%3C/svg%3E") repeat-x;background-size:240px 16px}

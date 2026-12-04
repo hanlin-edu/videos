@@ -7,11 +7,25 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@700;900&family=Chiron+GoRound+TC:wght@400;600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261203b">
+<link rel="stylesheet" href="style.css?v=20261204">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <filter id="crayon"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3"/></filter>
+  <!-- 蠟筆質感：邊緣抖動 + 斜向筆觸顆粒 -->
+  <filter id="crayon" x="-5%" y="-10%" width="110%" height="120%">
+    <feTurbulence type="fractalNoise" baseFrequency=".04" numOctaves="2" seed="2" result="wob"/>
+    <feDisplacementMap in="SourceGraphic" in2="wob" scale="7" result="shape"/>
+    <feTurbulence type="fractalNoise" baseFrequency=".9 .18" numOctaves="2" seed="5" result="n"/>
+    <feColorMatrix in="n" type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 .92  0 0 0 -1.3 .66" result="spk"/>
+    <feComposite in="spk" in2="shape" operator="in" result="spkIn"/>
+    <feMerge><feMergeNode in="shape"/><feMergeNode in="spkIn"/></feMerge>
+  </filter>
+  <!-- 水彩暈染 -->
+  <filter id="wash" x="-20%" y="-20%" width="140%" height="140%">
+    <feTurbulence type="fractalNoise" baseFrequency=".02" numOctaves="3" seed="9" result="w"/>
+    <feDisplacementMap in="SourceGraphic" in2="w" scale="28" result="d"/>
+    <feGaussianBlur in="d" stdDeviation="3"/>
+  </filter>
 </svg>
 
 <header class="hero">
@@ -21,9 +35,26 @@
   <p class="pill">線上研習</p>
   <h1>研習影片</h1>
   <p class="sub">六大領域・隨時回看</p>
-  <svg class="hills" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true">
-    <path filter="url(#crayon)" fill="#b9dc7a" d="M-30 70 C150 20 300 30 420 60 C560 95 700 25 860 40 C1000 55 1100 30 1230 45 V150 H-30Z"/>
-    <path filter="url(#crayon)" fill="#7fc25a" d="M-30 95 C180 60 330 80 500 90 C680 100 820 65 1000 75 C1100 80 1160 85 1230 80 V150 H-30Z"/>
+  <svg class="scene" viewBox="0 0 1200 230" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <g filter="url(#wash)" opacity=".85">
+      <ellipse cx="170" cy="40" rx="120" ry="34" fill="#fff"/><ellipse cx="250" cy="52" rx="80" ry="26" fill="#fff"/>
+      <ellipse cx="980" cy="30" rx="130" ry="30" fill="#fff"/><ellipse cx="1080" cy="46" rx="70" ry="22" fill="#fff"/>
+    </g>
+    <path filter="url(#crayon)" fill="#cfe69a" d="M-40 120 C120 70 260 80 400 110 C540 140 660 70 820 85 C980 100 1080 60 1240 80 V240 H-40Z"/>
+    <g filter="url(#crayon)">
+      <circle cx="70" cy="128" r="46" fill="#79b84f"/><circle cx="120" cy="140" r="38" fill="#8cc65c"/><circle cx="30" cy="150" r="34" fill="#6aa846"/>
+      <rect x="66" y="150" width="10" height="30" rx="4" fill="#9a7650"/>
+      <circle cx="1120" cy="122" r="50" fill="#79b84f"/><circle cx="1170" cy="140" r="38" fill="#6aa846"/><circle cx="1070" cy="146" r="32" fill="#8cc65c"/>
+      <circle cx="900" cy="118" r="22" fill="#8cc65c"/><circle cx="925" cy="124" r="17" fill="#79b84f"/>
+      <circle cx="300" cy="120" r="18" fill="#8cc65c"/>
+    </g>
+    <path filter="url(#crayon)" fill="#a9d36e" d="M-40 160 C150 120 330 140 520 150 C700 160 860 118 1040 130 C1120 136 1180 140 1240 135 V240 H-40Z"/>
+    <path filter="url(#crayon)" fill="#7fc25a" d="M-40 196 C200 172 380 190 600 192 C820 194 980 172 1240 182 V240 H-40Z"/>
+    <g fill="#fff8e0">
+      <circle cx="210" cy="168" r="3.5"/><circle cx="236" cy="176" r="3"/><circle cx="470" cy="166" r="3.5"/><circle cx="700" cy="170" r="3"/>
+      <circle cx="760" cy="160" r="3.5"/><circle cx="990" cy="150" r="3"/><circle cx="380" cy="158" r="3"/><circle cx="1010" cy="160" r="3.5"/>
+    </g>
+    <g fill="#f6c94e"><circle cx="222" cy="172" r="2.5"/><circle cx="725" cy="166" r="2.5"/><circle cx="420" cy="162" r="2.5"/><circle cx="1000" cy="156" r="2.5"/></g>
   </svg>
   <img class="ch hanhan" src="img/hanhan.webp" alt="" width="269" height="360">
 </header>
@@ -55,6 +86,6 @@
     <div class="frame"><iframe id="frame" title="影片" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
   </div>
 </dialog>
-<script src="app.js?v=20261203b"></script>
+<script src="app.js?v=20261204"></script>
 </body>
 </html>
