@@ -1,6 +1,20 @@
 (async function () {
   const $ = (id) => document.getElementById(id);
   let data;
+  // 先用上次記住的標題／副標，避免畫面先閃出舊文字
+  function applyHeader(st) {
+    if (!st) return;
+    if (st.title) { $("title").textContent = st.title; document.title = st.title; }
+    if (typeof st.subtitle === "string") { $("subtitle").textContent = st.subtitle; $("subtitle").hidden = !st.subtitle; }
+  }
+  try { applyHeader(JSON.parse(localStorage.getItem("siteHeader") || "null")); } catch (e) {}
+  const settingsP = window.loadSiteSettings().then((st) => {
+    if (st) {
+      applyHeader(st);
+      try { localStorage.setItem("siteHeader", JSON.stringify({ title: st.title || "", subtitle: typeof st.subtitle === "string" ? st.subtitle : null })); } catch (e) {}
+    }
+    return st;
+  });
   try {
     data = await (await fetch("data/videos.json?t=" + Date.now())).json();
   } catch (e) {
@@ -9,7 +23,7 @@
   }
   let newDays = 7; // 幾天內上傳的影片標 NEW
   // 後台設定（標題、聯絡連結、隱藏影片、隱藏科目）會立刻套用
-  const settings = await window.loadSiteSettings();
+  const settings = await settingsP;
   if (settings) applySettings(settings);
   const subjects = data.subjects;
   const state = { subject: subjects[0], term: "全部", q: "" };
@@ -182,8 +196,7 @@
   }
 
   function applySettings(st) {
-    if (st.title) { $("title").textContent = st.title; document.title = st.title; }
-    if (typeof st.subtitle === "string") { $("subtitle").textContent = st.subtitle; $("subtitle").hidden = !st.subtitle; }
+    applyHeader(st);
     if (Array.isArray(st.playlists)) {
       const off = new Set(st.playlists.filter((p) => p && p.hidden).map((p) => p.subject));
       if (off.size) {
