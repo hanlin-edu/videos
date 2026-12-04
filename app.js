@@ -113,6 +113,6 @@
   $("player").addEventListener("click", (e) => { if (e.target === $("player")) $("player").close(); });
   $("q").addEventListener("input", (e) => { state.q = e.target.value; render(); });
 
-  $("foot").textContent = "每天 00:00 自動更新｜最後更新 " + data.updated.slice(0, 10);
+  $("foot").textContent = "每天自動更新｜最後更新 " + data.updated.slice(0, 10);
   render();
 })();
