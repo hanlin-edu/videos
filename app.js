@@ -134,8 +134,8 @@
       data.videos = data.videos.filter((v) => !hide.has(v.id));
     }
     if (Array.isArray(st.contacts)) {
-      const icon = { fb: ["fb", "f"], line: ["line", "L"] };
-      $("contactLinks").replaceChildren(...st.contacts.filter((c) => c && c.url && /^https?:\/\//.test(c.url)).map((c) => {
+      const icon = { fb: ["fb", "f"], line: ["line", "L"], ig: ["ig", "IG"], yt: ["yt", "▶"], mail: ["mail", "✉"] };
+      $("contactLinks").replaceChildren(...st.contacts.filter((c) => c && c.url && /^(https?:\/\/|mailto:)/.test(c.url)).map((c) => {
         const a = document.createElement("a");
         a.href = c.url; a.target = "_blank"; a.rel = "noopener";
         const [cls, ch] = icon[c.type] || ["link", "↗"];

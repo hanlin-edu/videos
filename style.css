@@ -181,3 +181,6 @@ h1{font-size:clamp(30px,4.6vw,44px);margin:2px 0 0;letter-spacing:.12em;text-sha
 @media (max-width:520px){.contact{right:12px;bottom:12px}.contact-btn{padding:10px 16px;font-size:15px}}
 footer{padding-bottom:84px}
 .ic.link{background:var(--orange)}
+.ic.ig{background:linear-gradient(45deg,#f9a825,#e1306c,#833ab4);font-size:13px}
+.ic.yt{background:#e53935;font-size:13px}
+.ic.mail{background:#8d6e63}

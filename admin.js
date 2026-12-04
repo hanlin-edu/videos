@@ -149,7 +149,7 @@ async function start() {
         const clean = {
           title: (st.title || "").trim() || DEFAULTS.title,
           subtitle: (st.subtitle || "").trim(),
-          contacts: st.contacts.filter((c) => c.label.trim() && /^https?:\/\//.test(c.url.trim()))
+          contacts: st.contacts.filter((c) => c.label.trim() && /^(https?:\/\/|mailto:)/.test(c.url.trim()))
             .map((c) => ({ label: c.label.trim(), url: c.url.trim(), type: c.type || "link" })),
           playlists: st.playlists.filter((p) => p.subject.trim() && p.id.trim())
             .map((p) => ({ subject: p.subject.trim(), id: p.id.trim() })),
@@ -186,21 +186,48 @@ async function start() {
           saveBar(),
         ],
         contacts: () => {
+          const TYPES = [["fb", "Facebook"], ["line", "LINE"], ["ig", "Instagram"], ["yt", "YouTube"], ["mail", "Email"], ["link", "其他網站"]];
+          const typeSel = (val, onch) => h("select", { class: "in", style: "flex:0 0 130px", onchange: (e) => onch(e.target.value) },
+            ...TYPES.map(([v, l]) => h("option", { value: v, selected: val === v }, l)));
+          const fixUrl = (type, url) => {
+            url = url.trim();
+            if (type === "mail" && url && !url.startsWith("mailto:")) return "mailto:" + url;
+            if (url && !/^(https?:|mailto:)/.test(url)) return "https://" + url;
+            return url;
+          };
           const list = h("div");
-          const draw = () => list.replaceChildren(...st.contacts.map((c, i) => h("div", { class: "row" },
-            h("select", { class: "in xs", onchange: (e) => (c.type = e.target.value) },
-              ...[["fb", "FB"], ["line", "LINE"], ["link", "其他"]].map(([v, l]) => h("option", { value: v, selected: c.type === v }, l))),
-            h("input", { class: "in sm", placeholder: "顯示文字", value: c.label, oninput: (e) => (c.label = e.target.value) }),
-            h("input", { class: "in", placeholder: "https://…", value: c.url, oninput: (e) => (c.url = e.target.value) }),
-            h("button", { class: "icon-btn", title: "上移", onclick: () => { if (i) { [st.contacts[i - 1], st.contacts[i]] = [st.contacts[i], st.contacts[i - 1]]; draw(); } } }, "↑"),
-            h("button", { class: "icon-btn", title: "刪除", onclick: () => { st.contacts.splice(i, 1); draw(); } }, "✕"))));
+          const draw = () => list.replaceChildren(
+            ...(st.contacts.length ? [] : [h("p", { class: "note" }, "目前沒有連結，網站上的「聯絡我們」按鈕會隱藏。")]),
+            ...st.contacts.map((c, i) => h("div", { class: "row" },
+              typeSel(c.type, (v) => (c.type = v)),
+              h("input", { class: "in sm", placeholder: "顯示文字", value: c.label, oninput: (e) => (c.label = e.target.value) }),
+              h("input", { class: "in", placeholder: "網址", value: c.url, onchange: (e) => { c.url = fixUrl(c.type, e.target.value); e.target.value = c.url; } }),
+              h("button", { class: "icon-btn", title: "上移", onclick: () => { if (i) { [st.contacts[i - 1], st.contacts[i]] = [st.contacts[i], st.contacts[i - 1]]; draw(); } } }, "↑"),
+              h("button", { class: "icon-btn", title: "刪除", onclick: () => { if (confirm(`確定要刪除「${c.label || c.url}」嗎？`)) { st.contacts.splice(i, 1); draw(); } } }, "✕"))));
           draw();
+          // 新增連結表單
+          let nType = "link";
+          const nLabel = h("input", { class: "in sm", placeholder: "顯示文字，例如：學校官網" });
+          const nUrl = h("input", { class: "in", placeholder: "網址或 Email" });
+          const addBtn = h("button", {
+            class: "btn", onclick: async (e) => {
+              const url = fixUrl(nType, nUrl.value);
+              if (!nLabel.value.trim()) return toast("請填顯示文字", true);
+              if (!url) return toast("請填網址", true);
+              st.contacts.push({ type: nType, label: nLabel.value.trim(), url });
+              nLabel.value = ""; nUrl.value = ""; draw();
+              await save(e.currentTarget, "已新增並儲存");
+            },
+          }, "＋ 新增");
           return [
             h("h2", {}, "聯絡連結"),
-            h("p", { class: "hint" }, "網站右下角「聯絡我們」裡的連結。網址要以 https:// 開頭。全部刪除的話，按鈕會隱藏。"),
+            h("p", { class: "hint" }, "網站右下角「聯絡我們」裡的連結。新增後會自動儲存，網站重新整理就看得到。"),
+            h("div", { class: "add-box" },
+              h("strong", {}, "新增一個連結"),
+              h("div", { class: "row" }, typeSel(nType, (v) => (nType = v)), nLabel, nUrl, addBtn)),
+            h("h3", { class: "sub-h" }, "目前的連結"),
             list,
-            h("button", { class: "btn ghost", onclick: () => { st.contacts.push({ label: "", url: "", type: "link" }); draw(); } }, "＋ 新增連結"),
-            saveBar(),
+            saveBar("修改或刪除後，記得按儲存"),
           ];
         },
         playlists: () => {
