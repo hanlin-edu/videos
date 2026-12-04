@@ -49,13 +49,10 @@
     if (state.term !== "全部" && !names.includes(state.term)) state.term = "全部";
 
     // 最近一個學年的學期直接顯示，其餘收進「更早學期」選單
-    // 最新兩個學年直接顯示，更早的學年收進「更早學期」選單
-    const years = [...new Set(terms.map((t) => t.year))];
-    const recentYears = new Set(years.slice(0, 2));
-    const recent = terms.filter((t) => recentYears.has(t.year)).map((t) => t.term);
-    const older = terms.filter((t) => !recentYears.has(t.year));
-    $("terms").replaceChildren(...["全部", ...recent].map((t) =>
-      button(t === "全部" ? (q ? "全部結果" : "近兩學年") : t, t === state.term, () => pick(t))));
+    const latestYear = terms.length ? terms[0].year : null;
+    const recent = terms.filter((t) => t.year === latestYear).map((t) => t.term);
+    const older = terms.filter((t) => t.year !== latestYear);
+    $("terms").replaceChildren(...["全部", ...recent].map((t) => button(t, t === state.term, () => pick(t))));
 
     const more = $("moreBtn").parentElement;
     more.hidden = !older.length;
@@ -73,40 +70,63 @@
       return row;
     }));
 
-    const shown = state.term === "全部" ? (q ? names : recent) : [state.term];
-    if (!shown.length) {
+    if (!names.length) {
       $("list").innerHTML = '<p class="empty">目前沒有影片</p>';
       return;
     }
-    $("list").replaceChildren(...shown.map((t, i) => {
+
+    function termSection(t, open) {
       const vids = bySubject.filter((v) => v.term === t);
       const sec = document.createElement("details");
       sec.className = "term";
-      sec.open = i === 0 || shown.length === 1 || !!q;
+      sec.open = open;
       const sum = document.createElement("summary");
       sum.innerHTML = `<span class="dot"></span><span class="name">${t}</span><small>${vids.length} 部</small><span class="line"></span><span class="arrow" aria-hidden="true"></span>`;
       const grid = document.createElement("div");
       grid.className = "grid";
-      for (const v of vids) {
-        const c = document.createElement("button");
-        c.className = "card";
-        c.innerHTML = `<div class="thumb"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/${v.id}/mqdefault.jpg"></div><span></span>`;
-        if (newDays > 0 && Date.now() - Date.parse(v.published) < newDays * 864e5) {
-          c.querySelector(".thumb").insertAdjacentHTML("beforeend", '<b class="badge-new">NEW</b>');
-        }
-        const g = gradeOf(v.title);
-        if (g) {
-          const b = document.createElement("b");
-          b.className = "badge-grade"; b.textContent = g;
-          c.querySelector(".thumb").append(b);
-        }
-        c.querySelector("span").textContent = v.title;
-        c.onclick = () => play(v);
-        grid.append(c);
-      }
+      for (const v of vids) grid.append(card(v));
       sec.append(sum, grid);
       return sec;
-    }));
+    }
+
+    if (state.term !== "全部") {
+      $("list").replaceChildren(termSection(state.term, true));
+    } else if (q) {
+      $("list").replaceChildren(...names.map((t) => termSection(t, true)));
+    } else {
+      // 最近一個學年直接列出；更早的學年各自收成一個可展開的區塊
+      const out = recent.map((t, i) => termSection(t, i === 0));
+      const byY = new Map();
+      for (const t of older) (byY.get(t.year) || byY.set(t.year, []).get(t.year)).push(t.term);
+      for (const [y, list] of byY) {
+        const box = document.createElement("details");
+        box.className = "year";
+        const n = bySubject.filter((v) => v.year === y).length;
+        const sum = document.createElement("summary");
+        sum.innerHTML = `<span class="burger" aria-hidden="true"></span><span class="name">${y}學年</span><small>${list.length} 個學期・${n} 部</small><span class="line"></span><span class="arrow" aria-hidden="true"></span>`;
+        box.append(sum, ...list.map((t) => termSection(t, false)));
+        out.push(box);
+      }
+      $("list").replaceChildren(...out);
+    }
+  }
+
+  function card(v) {
+    const c = document.createElement("button");
+    c.className = "card";
+    c.innerHTML = `<div class="thumb"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/${v.id}/mqdefault.jpg"></div><span></span>`;
+    if (newDays > 0 && Date.now() - Date.parse(v.published) < newDays * 864e5) {
+      c.querySelector(".thumb").insertAdjacentHTML("beforeend", '<b class="badge-new">NEW</b>');
+    }
+    const g = gradeOf(v.title);
+    if (g) {
+      const b = document.createElement("b");
+      b.className = "badge-grade"; b.textContent = g;
+      c.querySelector(".thumb").append(b);
+    }
+    c.querySelector("span").textContent = v.title;
+    c.onclick = () => play(v);
+    return c;
   }
 
   $("moreBtn").onclick = (e) => {
@@ -170,6 +190,10 @@
         data.subjects = data.subjects.filter((s) => !off.has(s));
         data.videos = data.videos.filter((v) => !off.has(v.subject));
       }
+    }
+    if (st.terms && typeof st.terms === "object") {
+      const offY = new Set(Object.entries(st.terms).filter(([, v]) => v && v.hidden).map(([y]) => Number(y)));
+      if (offY.size) data.videos = data.videos.filter((v) => !offY.has(v.year));
     }
     if (Number(st.newDays) >= 0) newDays = Number(st.newDays);
     if (Array.isArray(st.hidden) && st.hidden.length) {

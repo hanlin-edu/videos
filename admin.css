@@ -49,3 +49,4 @@ label.f{display:block;font-weight:600;margin:12px 0 4px}
 .add-box strong{display:block;margin-bottom:2px}
 .sub-h{font-family:var(--title);font-size:16px;margin:18px 0 4px;color:var(--muted)}
 .row-off .in{opacity:.5;text-decoration:line-through}
+.term-card.off{opacity:.6;background:#f7f1e3}

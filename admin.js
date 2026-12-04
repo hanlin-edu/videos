@@ -131,7 +131,7 @@ async function start() {
     let videos = null;
     const tabs = [
       ["text", "網站文字"], ["contacts", "聯絡連結"], ["playlists", "科目與清單"],
-      ["terms", "假期日期"], ["hidden", "隱藏影片"], ["admins", "管理員"],
+      ["terms", "學年度設定"], ["hidden", "隱藏影片"], ["admins", "管理員"],
     ];
     let cur = "text";
     const $tabs = h("div", { class: "tabs", role: "tablist" });
@@ -156,7 +156,7 @@ async function start() {
             .map((p) => ({ subject: p.subject.trim(), id: p.id.trim(), hidden: !!p.hidden })),
           newDays: Math.max(0, Math.min(60, Number(st.newDays) || 0)),
           terms: Object.fromEntries(Object.entries(st.terms).filter(([y, v]) => /^\d{3}$/.test(y) && v && v.summer && v.winter)
-            .map(([y, v]) => [y, { summer: [v.summer[0] || "", v.summer[1] || ""], winter: [v.winter[0] || "", v.winter[1] || ""] }])),
+            .map(([y, v]) => [y, { summer: [v.summer[0] || "", v.summer[1] || ""], winter: [v.winter[0] || "", v.winter[1] || ""], hidden: !!v.hidden }])),
           hidden: [...new Set(st.hidden)],
           updatedAt: F.serverTimestamp(),
           updatedBy: email,
@@ -260,17 +260,19 @@ async function start() {
           const dateIn = (arr, i) => h("input", { type: "date", class: "in", style: "flex:0 0 150px", value: arr[i] || "", onchange: (e) => (arr[i] = e.target.value) });
           const draw = () => list.replaceChildren(...years().map((y) => {
             const t = st.terms[y];
-            return h("div", { class: "term-card" },
-              h("div", { class: "term-head" }, h("strong", {}, y + " 學年"),
-                h("button", { class: "icon-btn", title: "刪除", onclick: () => { if (confirm(`確定要刪除 ${y} 學年的日期嗎？`)) { delete st.terms[y]; draw(); } } }, "✕")),
+            return h("div", { class: "term-card" + (t.hidden ? " off" : "") },
+              h("div", { class: "term-head" }, h("strong", {}, y + " 學年", t.hidden ? h("span", { class: "tag", style: "margin-left:8px" }, "已隱藏") : null),
+                h("div", { class: "row", style: "margin:0" },
+                  h("button", { class: t.hidden ? "btn ghost" : "btn danger", style: "padding:6px 12px", onclick: () => { t.hidden = !t.hidden; draw(); } }, t.hidden ? "按此顯示" : "隱藏這個學年"),
+                  h("button", { class: "icon-btn", title: "刪除", onclick: () => { if (confirm(`確定要刪除 ${y} 學年的日期嗎？`)) { delete st.terms[y]; draw(); } } }, "✕"))),
               h("div", { class: "row" }, h("span", { class: "lab" }, "暑假"), dateIn(t.summer, 0), h("span", {}, "到"), dateIn(t.summer, 1)),
               h("div", { class: "row" }, h("span", { class: "lab" }, "寒假"), dateIn(t.winter, 0), h("span", {}, "到"), dateIn(t.winter, 1)));
           }));
           draw();
           const yIn = h("input", { class: "in xs", placeholder: "例如 116", inputmode: "numeric" });
           return [
-            h("h2", {}, "各學年假期日期"),
-            h("p", { class: "hint" }, "填暑假和寒假的第一天與最後一天。影片會這樣分類：暑假期間＝暑假；暑假結束後到寒假前＝上學期；寒假期間＝寒假；寒假結束後到下一學年暑假前＝下學期。沒填的學年先用暑假 7/1–8/31、寒假 1/21–2/10 估算。"),
+            h("h2", {}, "學年度設定"),
+            h("p", { class: "hint" }, "填暑假和寒假的第一天與最後一天。影片會這樣分類：暑假期間＝暑假；暑假結束後到寒假前＝上學期；寒假期間＝寒假；寒假結束後到下一學年暑假前＝下學期。沒填的學年先用暑假 7/1–8/31、寒假 1/21–2/10 估算。按「隱藏這個學年」並儲存，該學年的影片會立刻從網站上隱藏（日期改動則在下一次自動更新後生效）。"),
             h("div", { class: "row" }, yIn, h("button", {
               class: "btn ghost", onclick: () => {
                 const y = yIn.value.trim();
@@ -280,7 +282,7 @@ async function start() {
               },
             }, "＋ 新增學年")),
             list,
-            saveBar("下一次自動更新後生效"),
+            saveBar(),
           ];
         },
         hidden: () => {

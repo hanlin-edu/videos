@@ -189,3 +189,11 @@ footer{padding-bottom:84px}
 .badge-grade{right:8px;background:#fffdf3;color:var(--ink);border:2px solid #f3c95e}
 .admin-link{color:var(--muted);text-decoration:underline dotted}
 .admin-link:hover{color:var(--orange-deep)}
+details.year{margin-top:22px;background:#fff8e6;border:2px dashed #ecd49a;border-radius:20px;padding:4px 16px}
+details.year[open]{padding-bottom:16px}
+details.year>summary .name{font-size:22px;color:var(--muted)}
+details.year[open]>summary .name{color:var(--ink)}
+details.year>summary .burger{margin-right:6px}
+details.year details.term{margin-top:6px}
+details.year details.term summary .name{font-size:20px}
+@media (max-width:520px){details.year{padding:2px 10px}details.year>summary .name{font-size:19px}}
