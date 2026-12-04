@@ -2,7 +2,9 @@ name: 每日更新研習影片
 
 on:
   schedule:
-    - cron: "0 16 * * *"   # 台灣時間每天 00:00（GitHub 偶爾會晚幾分鐘）
+    # GitHub 在整點常因排隊而延遲或略過排程，所以錯開幾分鐘，並加一次備援
+    - cron: "5 16 * * *"    # 台灣時間每天 00:05
+    - cron: "35 21 * * *"   # 台灣時間每天 05:35（備援，有新影片才會變動）
   workflow_dispatch:        # 也可以在 Actions 頁面手動按「Run workflow」
 
 permissions:
