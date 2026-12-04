@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@700;900&family=Chiron+GoRound+TC:wght@400;600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261204d">
+<link rel="stylesheet" href="style.css?v=20261204e">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -31,8 +31,8 @@
 <header class="hero">
   <div class="sun s1"></div><div class="sun s2"></div>
   <p class="pill">線上研習</p>
-  <h1>翰林國小研習影片</h1>
-  <p class="sub">六大領域・隨時回看</p>
+  <h1 id="title">翰林國小研習影片</h1>
+  <p class="sub" id="subtitle">六大領域・隨時回看</p>
   <svg class="scene" viewBox="0 0 1600 110" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
     <path filter="url(#crayon)" fill="#cfe69a" d="M-40 50 C200 20 400 30 600 45 C800 60 1000 25 1250 35 C1400 40 1500 30 1640 38 V130 H-40Z"/>
     <g filter="url(#crayon)">
@@ -66,8 +66,10 @@
 <div class="contact">
   <div id="contactPanel" class="contact-panel" hidden>
     <p>聯絡我們</p>
+    <div id="contactLinks">
     <a href="https://www.facebook.com/profile.php?id=61550075616425" target="_blank" rel="noopener"><span class="ic fb" aria-hidden="true">f</span>翰林國小 FB</a>
     <a href="https://lin.ee/NGAZqCw" target="_blank" rel="noopener"><span class="ic line" aria-hidden="true">L</span>翰林研習 LINE@</a>
+    </div>
   </div>
   <button id="contactBtn" class="contact-btn" aria-expanded="false" aria-controls="contactPanel"><span class="burger" aria-hidden="true"></span>聯絡我們</button>
 </div>
@@ -81,6 +83,8 @@
     <div class="frame"><iframe id="frame" title="影片" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
   </div>
 </dialog>
-<script src="app.js?v=20261204d"></script>
+<script src="firebase-config.js?v=20261204e"></script>
+<script src="settings.js?v=20261204e"></script>
+<script src="app.js?v=20261204e"></script>
 </body>
 </html>

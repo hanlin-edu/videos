@@ -180,3 +180,4 @@ h1{font-size:clamp(30px,4.6vw,44px);margin:2px 0 0;letter-spacing:.12em;text-sha
 .ic.line{background:#06c755}
 @media (max-width:520px){.contact{right:12px;bottom:12px}.contact-btn{padding:10px 16px;font-size:15px}}
 footer{padding-bottom:84px}
+.ic.link{background:var(--orange)}

@@ -7,6 +7,9 @@
     $("list").innerHTML = '<p class="empty">影片資料讀取失敗，請稍後再試。</p>';
     return;
   }
+  // 後台設定（標題、聯絡連結、隱藏影片）會立刻套用
+  const settings = await window.loadSiteSettings();
+  if (settings) applySettings(settings);
   const subjects = data.subjects;
   const state = { subject: subjects[0], term: "全部", q: "" };
   const fromHash = decodeURIComponent(location.hash.slice(1));
@@ -122,6 +125,28 @@
   $("player").addEventListener("close", stop);
   $("player").addEventListener("click", (e) => { if (e.target === $("player")) $("player").close(); });
   $("q").addEventListener("input", (e) => { state.q = e.target.value; render(); });
+
+  function applySettings(st) {
+    if (st.title) { $("title").textContent = st.title; document.title = st.title; }
+    if (typeof st.subtitle === "string") { $("subtitle").textContent = st.subtitle; $("subtitle").hidden = !st.subtitle; }
+    if (Array.isArray(st.hidden) && st.hidden.length) {
+      const hide = new Set(st.hidden);
+      data.videos = data.videos.filter((v) => !hide.has(v.id));
+    }
+    if (Array.isArray(st.contacts)) {
+      const icon = { fb: ["fb", "f"], line: ["line", "L"] };
+      $("contactLinks").replaceChildren(...st.contacts.filter((c) => c && c.url && /^https?:\/\//.test(c.url)).map((c) => {
+        const a = document.createElement("a");
+        a.href = c.url; a.target = "_blank"; a.rel = "noopener";
+        const [cls, ch] = icon[c.type] || ["link", "↗"];
+        const i = document.createElement("span");
+        i.className = "ic " + cls; i.setAttribute("aria-hidden", "true"); i.textContent = ch;
+        a.append(i, document.createTextNode(c.label || c.url));
+        return a;
+      }));
+      document.querySelector(".contact").hidden = !st.contacts.length;
+    }
+  }
 
   $("foot").textContent = "每天自動更新｜最後更新 " + data.updated.slice(0, 10);
   render();

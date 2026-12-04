@@ -1,0 +1,36 @@
+rules_version = '2';
+// 管理後台的權限規則：把整份內容貼到 Firebase →「Firestore Database」→「規則」，再按「發布」。
+service cloud.firestore {
+  match /databases/{db}/documents {
+    function signedIn() { return request.auth != null && request.auth.token.email_verified == true; }
+    function me() { return request.auth.token.email.lower(); }
+    function adminDoc() { return /databases/$(db)/documents/admins/$(me()); }
+    function isAdmin() { return signedIn() && exists(adminDoc()); }
+    function isOwner() { return isAdmin() && get(adminDoc()).data.role == 'owner'; }
+    function noOwnerYet() { return !exists(/databases/$(db)/documents/meta/owner); }
+
+    // 網站設定：所有人可讀（網站要顯示），只有管理員能改
+    match /settings/{doc} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    // 管理員名單：管理員可看；只有最高管理員能新增、移除（不能移除自己）
+    match /admins/{email} {
+      allow read: if isAdmin();
+      allow create: if (isOwner() && request.resource.data.role == 'admin')
+        || (signedIn() && email == me() && request.resource.data.role == 'owner' && noOwnerYet()
+            && existsAfter(/databases/$(db)/documents/meta/owner));
+      allow delete: if isOwner() && email != me();
+      allow update: if false;
+    }
+
+    // 第一位登入的人可以認領「最高管理員」，之後就鎖住
+    match /meta/owner {
+      allow read: if signedIn();
+      allow create: if signedIn() && noOwnerYet() && request.resource.data.email == me()
+        && existsAfter(adminDoc());
+      allow update, delete: if false;
+    }
+  }
+}

@@ -9,6 +9,43 @@ from datetime import datetime, timedelta, timezone, date
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TW = timezone(timedelta(hours=8))
 CFG = json.load(open(os.path.join(ROOT, "config.json"), encoding="utf-8"))
+
+
+def firestore_settings():
+    """讀取管理後台存在 Firestore 的設定（科目與播放清單、寒假日期）。沒有設定就回傳 None。"""
+    import re
+    try:
+        js = open(os.path.join(ROOT, "firebase-config.js"), encoding="utf-8").read()
+        js = re.sub(r"/\*.*?\*/", "", js, flags=re.S)
+        m = re.search(r'projectId:\s*"([^"]+)"', js)
+        if not m:
+            return None
+        url = f"https://firestore.googleapis.com/v1/projects/{m.group(1)}/databases/(default)/documents/settings/site"
+        doc = json.loads(urllib.request.urlopen(url, timeout=30).read())
+    except Exception as e:
+        print("讀取後台設定失敗，改用 config.json：", e, file=sys.stderr)
+        return None
+
+    def dec(v):
+        if "stringValue" in v: return v["stringValue"]
+        if "integerValue" in v: return int(v["integerValue"])
+        if "doubleValue" in v: return v["doubleValue"]
+        if "booleanValue" in v: return v["booleanValue"]
+        if "arrayValue" in v: return [dec(x) for x in v["arrayValue"].get("values", [])]
+        if "mapValue" in v: return {k: dec(x) for k, x in v["mapValue"].get("fields", {}).items()}
+        return None
+    return dec({"mapValue": {"fields": doc.get("fields", {})}})
+
+
+_st = firestore_settings()
+if _st:
+    pls = [p for p in (_st.get("playlists") or []) if isinstance(p, dict) and p.get("subject") and p.get("id")]
+    if pls:
+        CFG["playlists"] = [{"subject": p["subject"], "id": p["id"]} for p in pls]
+    w = _st.get("winter")
+    if isinstance(w, dict) and w:
+        CFG["winter"] = {str(k): v for k, v in w.items() if isinstance(v, list) and len(v) == 2}
+    print("已套用後台設定")
 OUT = os.path.join(ROOT, "data", "videos.json")
 KEY = os.environ.get("YT_API_KEY", "").strip()
 
