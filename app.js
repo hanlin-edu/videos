@@ -7,7 +7,8 @@
     $("list").innerHTML = '<p class="empty">影片資料讀取失敗，請稍後再試。</p>';
     return;
   }
-  // 後台設定（標題、聯絡連結、隱藏影片）會立刻套用
+  let newDays = 7; // 幾天內上傳的影片標 NEW
+  // 後台設定（標題、聯絡連結、隱藏影片、隱藏科目）會立刻套用
   const settings = await window.loadSiteSettings();
   if (settings) applySettings(settings);
   const subjects = data.subjects;
@@ -87,6 +88,15 @@
         const c = document.createElement("button");
         c.className = "card";
         c.innerHTML = `<div class="thumb"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/${v.id}/mqdefault.jpg"></div><span></span>`;
+        if (newDays > 0 && Date.now() - Date.parse(v.published) < newDays * 864e5) {
+          c.querySelector(".thumb").insertAdjacentHTML("beforeend", '<b class="badge-new">NEW</b>');
+        }
+        const g = gradeOf(v.title);
+        if (g) {
+          const b = document.createElement("b");
+          b.className = "badge-grade"; b.textContent = g;
+          c.querySelector(".thumb").append(b);
+        }
         c.querySelector("span").textContent = v.title;
         c.onclick = () => play(v);
         grid.append(c);
@@ -126,9 +136,39 @@
   $("player").addEventListener("click", (e) => { if (e.target === $("player")) $("player").close(); });
   $("q").addEventListener("input", (e) => { state.q = e.target.value; render(); });
 
+  // 從標題判斷年段：低（1–2）、中（3–4）、高（5–6）年段；判斷不出就不標
+  function gradeOf(title) {
+    const N = { 一: 1, 二: 2, 三: 3, 四: 4, 五: 5, 六: 6, "1": 1, "2": 2, "3": 3, "4": 4, "5": 5, "6": 6 };
+    const seg = new Set();
+    const addG = (n) => seg.add(n <= 2 ? "低" : n <= 4 ? "中" : "高");
+    let m;
+    const r1 = /([低中高]{1,3})年[級段]/g;
+    while ((m = r1.exec(title))) for (const ch of m[1]) seg.add(ch);
+    const r2 = /([一二三四五六1-6])\s*年級/g;
+    while ((m = r2.exec(title))) addG(N[m[1]]);
+    const r3 = /([一二三四五六])升([一二三四五六])/g;
+    while ((m = r3.exec(title))) { addG(N[m[1]]); addG(N[m[2]]); }
+    const r5 = /([一二三四五六])[、，,和與及]([一二三四五六])年級/g;
+    while ((m = r5.exec(title))) { addG(N[m[1]]); addG(N[m[2]]); }
+    // 「六下」「4上」這類冊次；排除「115上」的學年和「試一下」這類口語
+    const r4 = /(?<![試看等想聊說玩查問動停休坐比算摸練一])([一二三四五六])[上下](?![子來去面])|(?<!\d)([1-6])[上下]/g;
+    while ((m = r4.exec(title))) addG(N[m[1] || m[2]]);
+    if (!seg.size) return "";
+    if (seg.size === 3) return "全年段";
+    return ["低", "中", "高"].filter((x) => seg.has(x)).join("") + "年段";
+  }
+
   function applySettings(st) {
     if (st.title) { $("title").textContent = st.title; document.title = st.title; }
     if (typeof st.subtitle === "string") { $("subtitle").textContent = st.subtitle; $("subtitle").hidden = !st.subtitle; }
+    if (Array.isArray(st.playlists)) {
+      const off = new Set(st.playlists.filter((p) => p && p.hidden).map((p) => p.subject));
+      if (off.size) {
+        data.subjects = data.subjects.filter((s) => !off.has(s));
+        data.videos = data.videos.filter((v) => !off.has(v.subject));
+      }
+    }
+    if (Number(st.newDays) >= 0) newDays = Number(st.newDays);
     if (Array.isArray(st.hidden) && st.hidden.length) {
       const hide = new Set(st.hidden);
       data.videos = data.videos.filter((v) => !hide.has(v.id));
@@ -148,6 +188,9 @@
     }
   }
 
-  $("foot").textContent = "每天自動更新｜最後更新 " + data.updated.slice(0, 10);
+  $("foot").replaceChildren("每天自動更新｜最後更新 " + data.updated.slice(0, 10) + "｜");
+  const adm = document.createElement("a");
+  adm.href = "admin.html"; adm.textContent = "管理後台"; adm.className = "admin-link";
+  $("foot").append(adm);
   render();
 })();

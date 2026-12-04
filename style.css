@@ -184,3 +184,8 @@ footer{padding-bottom:84px}
 .ic.ig{background:linear-gradient(45deg,#f9a825,#e1306c,#833ab4);font-size:13px}
 .ic.yt{background:#e53935;font-size:13px}
 .ic.mail{background:#8d6e63}
+.badge-new,.badge-grade{position:absolute;top:8px;font-family:var(--title);font-weight:900;font-size:12px;line-height:1;padding:5px 9px;border-radius:999px;letter-spacing:.04em;box-shadow:0 2px 0 rgba(0,0,0,.12)}
+.badge-new{left:8px;background:#e8453c;color:#fff}
+.badge-grade{right:8px;background:#fffdf3;color:var(--ink);border:2px solid #f3c95e}
+.admin-link{color:var(--muted);text-decoration:underline dotted}
+.admin-link:hover{color:var(--orange-deep)}

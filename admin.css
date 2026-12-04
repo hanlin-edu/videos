@@ -48,3 +48,4 @@ label.f{display:block;font-weight:600;margin:12px 0 4px}
 .add-box{background:#fff7e0;border:2px dashed #f3c95e;border-radius:16px;padding:12px 14px;margin-bottom:6px}
 .add-box strong{display:block;margin-bottom:2px}
 .sub-h{font-family:var(--title);font-size:16px;margin:18px 0 4px;color:var(--muted)}
+.row-off .in{opacity:.5;text-decoration:line-through}

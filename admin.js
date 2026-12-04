@@ -33,6 +33,7 @@ const DEFAULTS = {
   playlists: [],
   terms: {},
   hidden: [],
+  newDays: 7,
 };
 
 if (!window.FIREBASE_CONFIG) {
@@ -152,7 +153,8 @@ async function start() {
           contacts: st.contacts.filter((c) => c.label.trim() && /^(https?:\/\/|mailto:)/.test(c.url.trim()))
             .map((c) => ({ label: c.label.trim(), url: c.url.trim(), type: c.type || "link" })),
           playlists: st.playlists.filter((p) => p.subject.trim() && p.id.trim())
-            .map((p) => ({ subject: p.subject.trim(), id: p.id.trim() })),
+            .map((p) => ({ subject: p.subject.trim(), id: p.id.trim(), hidden: !!p.hidden })),
+          newDays: Math.max(0, Math.min(60, Number(st.newDays) || 0)),
           terms: Object.fromEntries(Object.entries(st.terms).filter(([y, v]) => /^\d{3}$/.test(y) && v && v.summer && v.winter)
             .map(([y, v]) => [y, { summer: [v.summer[0] || "", v.summer[1] || ""], winter: [v.winter[0] || "", v.winter[1] || ""] }])),
           hidden: [...new Set(st.hidden)],
@@ -183,6 +185,8 @@ async function start() {
           h("input", { id: "t1", class: "in", value: st.title, oninput: (e) => (st.title = e.target.value) }),
           h("label", { class: "f", for: "t2" }, "副標題（可留空）"),
           h("input", { id: "t2", class: "in", value: st.subtitle, oninput: (e) => (st.subtitle = e.target.value) }),
+          h("label", { class: "f", for: "t3" }, "「NEW」標籤：幾天內上傳的影片要標示（填 0 就不顯示）"),
+          h("div", { class: "row" }, h("input", { id: "t3", class: "in xs", type: "number", min: "0", max: "60", value: String(st.newDays ?? 7), oninput: (e) => (st.newDays = e.target.value) }), h("span", {}, "天內")),
           saveBar(),
         ],
         contacts: () => {
@@ -232,18 +236,19 @@ async function start() {
         },
         playlists: () => {
           const list = h("div");
-          const draw = () => list.replaceChildren(...st.playlists.map((p, i) => h("div", { class: "row" },
+          const draw = () => list.replaceChildren(...st.playlists.map((p, i) => h("div", { class: "row" + (p.hidden ? " row-off" : "") },
             h("input", { class: "in xs", placeholder: "科目", value: p.subject, oninput: (e) => (p.subject = e.target.value) }),
             h("input", {
               class: "in", placeholder: "貼上 YouTube 播放清單網址", value: p.id,
               onchange: (e) => { const m = e.target.value.match(/[?&]list=([\w-]+)/); p.id = m ? m[1] : e.target.value.trim(); e.target.value = p.id; },
             }),
+            h("button", { class: p.hidden ? "btn ghost" : "btn danger", style: "padding:6px 12px", onclick: () => { p.hidden = !p.hidden; draw(); } }, p.hidden ? "已隱藏・按此顯示" : "隱藏"),
             h("button", { class: "icon-btn", title: "上移", onclick: () => { if (i) { [st.playlists[i - 1], st.playlists[i]] = [st.playlists[i], st.playlists[i - 1]]; draw(); } } }, "↑"),
             h("button", { class: "icon-btn", title: "刪除", onclick: () => { if (confirmRemove(p.subject)) { st.playlists.splice(i, 1); draw(); } } }, "✕"))));
           draw();
           return [
             h("h2", {}, "科目與播放清單"),
-            h("p", { class: "hint" }, "可以直接貼上整個播放清單網址，會自動抓出清單代碼。順序就是網站上科目按鈕的順序。改完後，下一次自動更新（每天 00:05）網站才會換成新的影片。"),
+            h("p", { class: "hint" }, "可以直接貼上整個播放清單網址，會自動抓出清單代碼。順序就是網站上科目按鈕的順序。新增或更換清單，要等下一次自動更新（每天 00:05）才會出現新影片；按「隱藏」並儲存，整個科目會立刻從網站上消失（影片資料保留，隨時可以再顯示）。"),
             list,
             h("button", { class: "btn ghost", onclick: () => { st.playlists.push({ subject: "", id: "" }); draw(); } }, "＋ 新增科目"),
             saveBar(),
