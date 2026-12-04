@@ -68,7 +68,7 @@
 
     const shown = state.term === "全部" ? names : [state.term];
     if (!shown.length) {
-      $("list").innerHTML = '<p class="empty"><img src="img/pipi.webp" alt="" width="120">目前沒有影片</p>';
+      $("list").innerHTML = '<p class="empty">目前沒有影片</p>';
       return;
     }
     $("list").replaceChildren(...shown.map((t, i) => {
