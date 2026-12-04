@@ -161,3 +161,22 @@ h1{font-size:clamp(30px,4.6vw,44px);margin:2px 0 0;letter-spacing:.12em;text-sha
 .lulu{top:16px}.jiajia{top:18px}
 @media (max-width:520px){.scene{height:46px;margin-top:-4px}.hanhan{height:36px;bottom:8px}.lulu{top:18px}.jiajia{top:20px}}
 .scene{width:calc(100% + 40px);margin-left:-20px;margin-right:-20px}
+
+/* 聯絡我們浮動按鈕 */
+.contact{position:fixed;right:18px;bottom:18px;z-index:20;display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+.contact-btn{display:flex;align-items:center;gap:10px;font-family:var(--title);font-weight:700;font-size:16px;color:#fff;background:var(--orange);border:0;border-radius:999px;padding:12px 20px;cursor:pointer;box-shadow:0 5px 0 var(--orange-deep),0 8px 20px rgba(90,70,50,.25);transition:transform .12s}
+.contact-btn:hover{transform:translateY(-2px)}
+.contact-btn .burger,.contact-btn .burger::before,.contact-btn .burger::after{background:#fff}
+.contact-btn[aria-expanded=true] .burger{background:transparent}
+.contact-btn[aria-expanded=true] .burger::before{top:0;transform:rotate(45deg)}
+.contact-btn[aria-expanded=true] .burger::after{top:0;transform:rotate(-45deg)}
+.burger::before,.burger::after{transition:transform .2s,top .2s}
+.contact-panel{background:#fffdf7;border:2px solid #f3c95e;border-radius:18px;padding:12px;min-width:220px;box-shadow:0 8px 0 #efe0bd,0 10px 24px rgba(90,70,50,.18);animation:fade .2s ease}
+.contact-panel p{margin:0 6px 6px;font-family:var(--title);font-weight:700;color:var(--muted);font-size:14px}
+.contact-panel a{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:12px;color:var(--ink);text-decoration:none;font-weight:600;font-size:16px}
+.contact-panel a:hover{background:#fbe3a6}
+.ic{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:800;font-family:Arial,sans-serif;font-size:17px;flex:none}
+.ic.fb{background:#1877f2}
+.ic.line{background:#06c755}
+@media (max-width:520px){.contact{right:12px;bottom:12px}.contact-btn{padding:10px 16px;font-size:15px}}
+footer{padding-bottom:84px}

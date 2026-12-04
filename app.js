@@ -99,8 +99,18 @@
     $("morePanel").hidden = !open;
     $("moreBtn").setAttribute("aria-expanded", String(open));
   };
-  document.addEventListener("click", (e) => { if (!e.target.closest(".more")) closeMore(); });
-  document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeMore(); });
+  function closeContact() { $("contactPanel").hidden = true; $("contactBtn").setAttribute("aria-expanded", "false"); }
+  $("contactBtn").onclick = (e) => {
+    e.stopPropagation();
+    const open = $("contactPanel").hidden;
+    $("contactPanel").hidden = !open;
+    $("contactBtn").setAttribute("aria-expanded", String(open));
+  };
+  document.addEventListener("click", (e) => {
+    if (!e.target.closest(".more")) closeMore();
+    if (!e.target.closest(".contact")) closeContact();
+  });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") { closeMore(); closeContact(); } });
 
   function play(v) {
     $("ptitle").textContent = v.title;
